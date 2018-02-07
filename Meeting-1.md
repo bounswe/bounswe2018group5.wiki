@@ -1,0 +1,36 @@
+# Meeting 1 - 07.02.2018
+
+## Agenda
+* Discuss the # repository readme part, customize it
+* Create custom labels for git issues
+* Create wiki page in the repository
+* Discuss software development methodologies
+
+## Meeting Details 
+
+Meeting Time | 18:00 - 19:00
+------------ | -------------
+Location | BM Lounge, North Campus
+Note Taker | Enis Simsar
+
+### Attendees
+* [Bahadır ÖNCEL](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel)
+* [Alp Kaan USEN](https://github.com/bounswe/bounswe2018group5/wiki/alp-kaan-usen)
+* [Muhammed Emin AYAR](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-ayar)
+* [İhsan Berkan BALABAN](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban)
+* [Batuhan Enes ÇAĞLAYAN](https://github.com/bounswe/bounswe2018group5/wiki/batuhan-enes-caglayan)
+* [Güliz İrem GÖKÇELER](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler)
+* [Muhammed Emin GÜRE](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-gure)
+* [Enis SİMSAR](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
+
+## Action Items
+Person | Action Item | Deadline
+------------ | ------------- | -------------
+[Batuhan Enes ÇAĞLAYAN](https://github.com/bounswe/bounswe2018group5/wiki/batuhan-enes-caglayan) | Creating a survey about weekly meeting hour. | until 23:00, 07.02.2018
+[Enis SİMSAR](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar) | Creating a workspace in Slack. Integrating the GitHub repository. Creating a Google Calendar and integrating it into Slack. | until 23:00, 07.02.2018
+[Muhammed Emin GÜRE](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-gure) | Creating a project for our repository. |  until 23:50, 09.02.2018
+[Bahadır ÖNCEL](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Creating GitHub repository assignment page in wiki. |  until 23:50, 09.02.2018
+Each member | Researching a GitHub repository and analyzing it. | until 23:50, 11.02.2018 
+Each member | Creating an issue about creating profile page in wiki page with the surname,  label 'wiki' and assignee her/himself. Creating her/his profile page. | until 23:50, 11.02.2018 
+Each member | Studying Markdown syntax. [Helpful Link](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) | until 23:50, 11.02.2018 
+Each member | Studying Git. [Helpful Link](https://www.codecademy.com/learn/learn-git) | until 23:50, 11.02.2018 
