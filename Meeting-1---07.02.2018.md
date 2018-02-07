@@ -1,4 +1,4 @@
-# Meeting 1 - 07.02.2018
+# Meeting 1
 
 ## Agenda
 * Discuss the # repository readme part, customize it
