@@ -13,7 +13,7 @@
 * [Enis SİMSAR](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
 
 ## Research
-* [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/repo-research)
+* [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
 
 ##  Meeting Notes
 ### CmpE 352 Meeting Notes
