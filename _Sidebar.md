@@ -2,7 +2,7 @@
 
 ##  Meeting Notes
 ### CmpE 352 Meeting Notes
-* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/meeting1) 
+* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
 
 ## Group Members
 * [Bahadır ÖNCEL](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
