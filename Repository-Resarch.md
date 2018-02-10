@@ -34,11 +34,25 @@
 + Sample code pieces demonstrating use cases
 + Lots of sample pictures
 
-### what could be improved
+### What could be improved
 
 + readme painfully long
 + Some images on readme are not loading
 + Too few labels
+
+## [carbon](https://github.com/dawnlabs/carbon)
+
+### What we liked
+
++ explaining project's function and usage effectively in README
++ example picture demonstrating project's function in README
++ pictures of contributors along with links to their github profile and contributions in README
+
+### What could be improved
+
++ harmony of the project logo with background in README
++ no Wiki page
++ too few labels for issues
 
 # Boun Repos
 
