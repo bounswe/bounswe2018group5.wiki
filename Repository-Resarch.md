@@ -14,7 +14,7 @@
 + Too many labels
 + Some labels could be torn down to smaller labels
 
-## [Bootstrap](https://github.com/fastlane/fastlane)
+## [Bootstrap](https://github.com/twbs/bootstrap)
 
 ### What we liked
 
@@ -53,6 +53,19 @@
 + harmony of the project logo with background in README
 + no Wiki page
 + too few labels for issues
+
+## [Jekyll](https://github.com/dawnlabs/carbon)
+
+### What we liked
+
++ philosophy part
++ diving in part
++ readme short and to the point
+
+### What could be improved
+
++ too many labels
++ readme too plain
 
 # Boun Repos
 
