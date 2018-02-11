@@ -1,7 +1,7 @@
 # Non-Boun Repos
 
 ## [Tensorflow](https://github.com/tensorflow/tensorflow)
-This repository is about computation using data flow graphs for scalable machine learning. It is supported by Google. It is a very popular repository. It has 88.987 stars and 56.664 forks 🆒. It is also a very big repository. It has 28.282 commits and 1.319 contributors 🆒. Most of the companies, such as NVIDIA, UBER, Google, eBay, Google, SnapChat, Twitter, Xiaomi, Intel, CocaCola, Dropbox and etc, use this package.
+This repository is about computation using data flow graphs for scalable machine learning. It is supported by Google. It is a very popular repository. It has 88.987 stars and 56.664 forks 🆒. It is also a very big repository. It has 28.282 commits and 1.319 contributors 🆒. Most of popular companies, such as NVIDIA, UBER, Google, eBay, Google, SnapChat, Twitter, Xiaomi, Intel, CocaCola, Dropbox and etc, use this package.
 
 ### What we liked
 
