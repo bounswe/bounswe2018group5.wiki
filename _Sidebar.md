@@ -1,5 +1,12 @@
 # CmpE 352 & 451 - Group 5 
  
+##  Meeting Notes
+### CmpE 352 Meeting Notes
+* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
+
+## Homeworks
+* #1: [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
+
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
 * [Alp Kaan Usen](https://github.com/bounswe/bounswe2018group5/wiki/alp-kaan-usen)
@@ -11,10 +18,3 @@
 * [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar)
 * [Utku Alhan](https://github.com/bounswe/bounswe2018group5/wiki/utku-alhan)
 * [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
-
-## Research
-* [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
-
-##  Meeting Notes
-### CmpE 352 Meeting Notes
-* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018)
