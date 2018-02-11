@@ -1,5 +1,7 @@
 # CmpE 352 & 451 - Group 5 
 
+Our meetings are scheduled for this semester. We regularly meet in every Wednesday at 18.15-19.15.
+
 ##  Meeting Notes
 ### CmpE 352 Meeting Notes
 * [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
