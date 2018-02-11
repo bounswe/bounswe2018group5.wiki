@@ -28,7 +28,7 @@ Note Taker | Enis Simsar
 ### Complementary Meeting Selfie
 ![](https://i.imgur.com/KMK1x3N.jpg)
 
-## Meeting in Minues
+## Meeting in Minutes
 * We got to know each other. Most of our team hasn't done any teamwork in the past, so this is an exciting experience!
 * Action point created for creating/sending out the poll for weekly meeting time.
 * We decided to build up our readme part over time, as the project progresses. We discussed some example readme's and made up our mind about it's future. (Spoiler: centering the key image makes a significant difference)
