@@ -1,7 +1,7 @@
 # Non-Boun Repos
 
 ## [Tensorflow](https://github.com/tensorflow/tensorflow)
-This repository is about computation using data flow graphs for scalable machine learning. It is supported by Google. It is a very popular repository. It has 88.987 stars and 56.664 forks 🆒. It is also a very big repository. It has 28.282 commits and 1.319 contributors 🆒. Most of popular companies, such as NVIDIA, UBER, Google, eBay, Google, SnapChat, Twitter, Xiaomi, Intel, CocaCola, Dropbox and etc, use this package.
+This repository is about computation using data flow graphs for scalable machine learning. It is supported by Google. It is a very popular repository. It has 88.987 🌟  and 56.664 forks 🆒. It is also a very big repository. It has 28.282 commits and 1.319 contributors 🆒. Most of the popular companies, such as NVIDIA, UBER, Google, eBay, Google, SnapChat, Twitter, Xiaomi, Intel, CocaCola, Dropbox and etc, use this package.
 
 ### What we liked
 
@@ -16,7 +16,21 @@ This repository is about computation using data flow graphs for scalable machine
 
 * Milestone section is not used efficiently.
 * They do not use assignee feature in issues effectively. 
-* Contributing this repository is very hard because it has a very large amount of opened issues and pull-requests. 
+* Contributing this repository is very hard because it has a very large amount of opened issues and pull-requests.
+* They do not use Wiki.
+
+## [Docker Compose](https://github.com/docker/compose) 
+Docker containerizes our projects' modules. For example, it allows us to use MongoDB in our computer within a virtual machine. In another saying, it creates environments for our project. Moreover, Docker Compose defines and runs multi-container applications with Docker. We create a .yml file, docker files for this and run a comment `docker-compose up`. It builds all containers in the .yml file and runs them. This repository has 11.810 ⭐️  and 1.879 forks, 4.696 commits, and 266 contributors. These numbers are little small for this project.
+
+### What we liked
+* They used milestones very effectively, opened milestones for each version and closed finished ones. They categorize issues according to milestones.
+* The convention of their commits' messages is fixed. 
+* They used a Wiki at some point, but they did not continue.
+* Their ReadME file is structured. They give a simple usage, some references from their website, and requirements.
+
+### What could be improved
+* They specialized labels according to their needs but the convention is not easily understood. Their colors are not selecting carefully. 
+* Their branches' names are not understandable.
 
 ## [Fastlane](https://github.com/fastlane/fastlane)
 
