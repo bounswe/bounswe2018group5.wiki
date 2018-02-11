@@ -8,7 +8,8 @@ This repository is about computation using data flow graphs for scalable machine
 * Using a GoogleBot for automatic labeling for issues. They have a very large amount of issues. In this situation, automatic labeling is very effective.
 * README file is short but very useful. They give their build results for each platform in the beginning of the README file. They give installation information for each platform and python version separately. Then, we can look a simple snippet for testing our installation. Lastly, they give more information (lessons, its website, and etc) Tensoflow, and Licence file link.
 * Their description tags are very explanatory. When one wants to find ML, NN, DL and etc, s/he can easily find this repository.
-* Their project structure is very confusing to understand for beginners. 
+* Their project structure is very confusing to understand for beginners.
+* They used seventeen branches. This very good for handling version management for large projects.  
 
 ### What could be improved
 
