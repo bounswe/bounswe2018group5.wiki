@@ -67,6 +67,21 @@
 + too many labels
 + readme too plain
 
+## [GitPoint](https://github.com/gitpoint/git-point)
+
+### What we liked
+
++ download links for the final app
++ table of contents
++ sponsors and backers part
++ multiple screenshots in a good shape
+
+### What could be improved
+
++ gifs may be added
++ so many open issues and pull requests
++ rarely used labels
+
 # Boun Repos
 
 ## [2017Group2 - Looking For Concerts](https://github.com/bounswe/bounswe2017group2)
