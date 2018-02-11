@@ -72,7 +72,7 @@ This repository is about computation using data flow graphs for scalable machine
 + no Wiki page
 + too few labels for issues
 
-## [Jekyll](https://github.com/dawnlabs/carbon)
+## [Jekyll](https://github.com/jekyll/jekyll)
 
 ### What we liked
 
