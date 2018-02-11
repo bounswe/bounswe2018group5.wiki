@@ -1,5 +1,21 @@
 # Non-Boun Repos
 
+## [Tensorflow](https://github.com/tensorflow/tensorflow)
+This repository is about computation using data flow graphs for scalable machine learning. It is supported by Google. It is a very popular repository. It has 88.987 stars and 56.664 forks 🆒. It is also a very big repository. It has 28.282 commits and 1.319 contributors 🆒. Most of the companies, such as NVIDIA, UBER, Google, eBay, Google, SnapChat, Twitter, Xiaomi, Intel, CocaCola, Dropbox and etc, use this package.
+
+### What we liked
+
+* Using a GoogleBot for automatic labeling for issues. They have a very large amount of issues. In this situation, automatic labeling is very effective.
+* README file is short but very useful. They give their build results for each platform in the beginning of the README file. They give installation information for each platform and python version separately. Then, we can look a simple snippet for testing our installation. Lastly, they give more information (lessons, its website, and etc) Tensoflow, and Licence file link.
+* Their description tags are very explanatory. When one wants to find ML, NN, DL and etc, s/he can easily find this repository.
+* Their project structure is very confusing to understand for beginners. 
+
+### What could be improved
+
+* Milestone section is not used efficiently.
+* They do not use assignee feature in issues effectively. 
+* Contributing this repository is very hard because it has a very large amount of opened issues and pull requests. 
+
 ## [Fastlane](https://github.com/fastlane/fastlane)
 
 ### What we liked
@@ -20,7 +36,7 @@
 
 + Minimalistic logo
 + Centered logo and quick summary
-+ Quick start clear enough
++ Quickstart clear enough
 + What's included
 
 ### What could be improved
@@ -46,7 +62,7 @@
 
 + explaining project's function and usage effectively in README
 + example picture demonstrating project's function in README
-+ pictures of contributors along with links to their github profile and contributions in README
++ pictures of contributors along with links to their GitHub profile and contributions in README
 
 ### What could be improved
 
