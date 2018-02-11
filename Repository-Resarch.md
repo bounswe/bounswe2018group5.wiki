@@ -14,7 +14,7 @@ This repository is about computation using data flow graphs for scalable machine
 
 * Milestone section is not used efficiently.
 * They do not use assignee feature in issues effectively. 
-* Contributing this repository is very hard because it has a very large amount of opened issues and pull requests. 
+* Contributing this repository is very hard because it has a very large amount of opened issues and pull-requests. 
 
 ## [Fastlane](https://github.com/fastlane/fastlane)
 
@@ -128,7 +128,7 @@ This repository is about computation using data flow graphs for scalable machine
 + Structured and clear readme
 + Good number of labels
 + Wiki clearly structured
-  + Has speficiations for how to write stuff
+  + Has specifications for how to write stuff
   + Meeting notes has agenda and action points
 + Use of project board
 
