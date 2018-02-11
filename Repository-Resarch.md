@@ -10,6 +10,7 @@ This repository is about computation using data flow graphs for scalable machine
 * Their description tags are very explanatory. When one wants to find ML, NN, DL and etc, s/he can easily find this repository.
 * Their project structure is very confusing to understand for beginners.
 * They used seventeen branches. This very good for handling version management for large projects.  
+* The convention of their commits' messages is standard. Although it has 1.319 contributors, this convention is protected.
 
 ### What could be improved
 
