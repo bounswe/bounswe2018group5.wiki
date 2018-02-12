@@ -33,7 +33,7 @@ Docker containerizes our projects' modules. For example, it allows us to use Mon
 * Their branches' names are not understandable.
 
 ## [Fastlane](https://github.com/fastlane/fastlane)
-
+`fastlane` is a tool for iOS and Android developers to automate tedious tasks like generating screenshots, dealing with provisioning profiles, and releasing your application.
 ### What we liked
 
 + Centered picture in readme
@@ -47,7 +47,7 @@ Docker containerizes our projects' modules. For example, it allows us to use Mon
 + Some labels could be torn down to smaller labels
 
 ## [Bootstrap](https://github.com/twbs/bootstrap)
-
+Sleek, intuitive, and powerful front-end framework for faster and easier web development. 
 ### What we liked
 
 + Minimalistic logo
@@ -72,7 +72,7 @@ Docker containerizes our projects' modules. For example, it allows us to use Mon
 + Some images on readme are not loading
 + Too few labels
 
-## [carbon](https://github.com/dawnlabs/carbon)
+## [Carbon](https://github.com/dawnlabs/carbon)
 You know [all](https://twitter.com/dan_abramov/status/890191815567175680) [of](https://twitter.com/reactjs/status/890511993261654017) [those](https://twitter.com/notquiteleo/status/873483329345028096) [code](https://twitter.com/thejameskyle/status/884986927954497536) [screenshots](https://twitter.com/zeithq/status/805779711154647040) you see on Twitter? Though the code's usually impressive, creators of carbon saw room for improvement in the aesthetic department. Carbon makes it easy to create and share beautiful images of your source code.
 
 ### What we liked
