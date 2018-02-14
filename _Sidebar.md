@@ -19,3 +19,7 @@
 * [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar)
 * [Utku Alhan](https://github.com/bounswe/bounswe2018group5/wiki/utku-alhan)
 * [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
+
+## About Repository
+[Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System) <br/>
+[Issue, Commit and Wiki Stlye](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
