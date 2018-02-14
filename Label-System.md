@@ -10,7 +10,7 @@ These states cover every status, worth to know, an issue may currently be in. Th
 
 ![](https://i.hizliresim.com/PlrLO5.jpg)
 
-You might notice that we preserved some default labels such as **question** and **bug**. Again, these secondary labels cover every kind of type an issue may be. An issue still can have only one **type** label because it would not be very meaningful for an issue to have labels "**Type: Bug**" and "**Type: Maintenance**" at the same time.
+You might notice that we preserved some default labels such as **question** and **bug**. Again, these secondary labels cover every kind of type an issue may be. An issue still can have only one **type** label because it would not be very meaningful for an issue to possess labels "**Type: Bug**" and "**Type: Maintenance**" at the same time.
 
 We have other types of labels, **effort** which have sub-labels _high_, _medium_ and _low_ and **priority** which has the same subtypes as **effort** but with an extra sub-label, _critical_. 
 
