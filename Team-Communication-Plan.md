@@ -6,10 +6,11 @@ is our main communication channel. 💕 We have created an invite link for our p
 Benefits of Slack:
 
 * Has bots
-  * Piazza bot: In-house bot that sends a notification for each new post [[Enis Simsar]] is awesome 🔥
-  * Github bot: Awesome for tracking github status
-  * Polly bot: Quick polls, right inside slack
-* Has channels: Specialized channels makes communcation structured
+  * Piazza Bot: In-house bot that sends a notification for each new post [[Enis Simsar]] is awesome 🔥
+  * Github Bot: Awesome for tracking GitHub status
+  * Polly Bot: Quick polls, right inside slack
+  * Google Bot: Notify about events in our team Calendar such as a meeting. Also, it sends a summary of the current week's events
+* Has channels: Specialized channels makes communication structured
 * Has threads: For further structure
 
 ---
@@ -25,4 +26,4 @@ is our home, warm and sweet. 🏚 Anything that needs publicity will be there.
 
 # Weekly Meetings
 
-We have a Weekly meeting **every week, at Wednesday, 18:15, BM Lounge**. Meeting is public, but attend with caution - might get bored. We even bring coffee sometimes! ☕️
+We have a Weekly meeting **every week, at Wednesday, 18:15, BM Lounge**. Each meeting is public but attend with caution - might get bored. We even bring coffee sometimes! ☕️
