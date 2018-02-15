@@ -36,12 +36,28 @@ Selfie goes here
 
 ## Meeting in Minutes
 * We started to this meeting with all members.
+* We talked about previous week tasks which are done in our GitHub Issue page and in Meeting #1 Notes.
+* We decided to change the notation of each GitHub user link.
+	* Now, we will use ```[[First Name {Middle Name} Last Name]]```
+* We decided to discuss our group name and project name in our Slack Workspace.
+* We introduced ourselves and the GitHub Repository to people who did not attend to the first meeting. At first, they took first week assignments.
+* We decided base convention of Issue Title, Commit Message and Wiki Style. For addition conventions will be searched.
+	* Issue title has to start with a verb or somebody’s last name.
+	* Commit Message has to start with a verb in first line. First Line must be a summary of this commit. Then, it must continue with bullets.
+ * For initial state of the project, we concluded that current labels are enough but we have not a labels guide. A guide about labels will be added to Wiki.
+ * We discussed the project discription. We predicted that the implementation of payment and recommendation will be hard. 
+	 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) sent some links  about freelancer. People that read these documents discussed these documents, others listened them and gave their opinions.
+ * After studying last presentation, from the old CmpE352/451 repositories we examined an example of its requirements section. 
+* [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) created a Slack channel about requirements.
+	* We will discuss our requirements in this channel.
+	* We gave an intiutive about how a requirement should be.
+		* Example: ```User Interface > shall support instant messaging```  
 
 ## Action Items
 Person | Action Item | Deadline
 ------------ | ------------- | -------------
 [[Utku Alhan]], [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar) | Creating an issue about creating profile page in wiki page with the surname, label 'wiki' and assignee her/himself. Creating her/his profile page. | 18:00, 17.02.2018
-??? | Writing discuss output about project requirements to Wiki. | 18:00, 17.02.2018
+[[Alp Kaan Usen]], [[Utku Alhan]] | Writing discuss output about project requirements to Wiki. | 18:00, 17.02.2018
 [[Batuhan Enes Çağlayan]] | Adding a Label Guide Page to Wiki. | 18:00, 17.02.2018
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Adding Team Communication Plan page to Wiki. |  18:00, 17.02.2018
 [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) | Writing discuss output about issue title, commit message, and wiki style to Wiki. | 18:00, 17.02.2018 
