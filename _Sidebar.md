@@ -21,5 +21,5 @@
 * [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
 
 ## About Repository
-[Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System) <br/>
-[Issue, Commit and Wiki Style](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
+* [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System) <br/>
+* [Issue, Commit and Wiki Style](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
