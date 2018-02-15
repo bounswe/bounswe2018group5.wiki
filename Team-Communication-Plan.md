@@ -16,7 +16,7 @@ Benefits of Slack:
 ---
 
 ### Whatsapp 
-is our B-plan. ⬇️ We only used Whatsapp on our first day, to invite people to Slack. If someone is unreachable via Slack for some amount of time and we need time, Whatsapp will be tried.
+is our B-plan. ⬇️ We only used Whatsapp on our first day, to invite people to Slack. If someone is unreachable via Slack for some amount of time and we need them asap, Whatsapp will be tried.
 
 ---
 ### Github 
