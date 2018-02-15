@@ -8,6 +8,11 @@
 ## Assignments
 * [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
 
+## Resources
+* [[Team Communication Plan]]
+* [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
+* [Issue, Commit and Wiki Style](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
+
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
 * [Alp Kaan Usen](https://github.com/bounswe/bounswe2018group5/wiki/alp-kaan-usen)
@@ -19,8 +24,3 @@
 * [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar)
 * [Utku Alhan](https://github.com/bounswe/bounswe2018group5/wiki/utku-alhan)
 * [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
-
-## Resources
-* [[Team Communication Plan]]
-* [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
-* [Issue, Commit and Wiki Style](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
