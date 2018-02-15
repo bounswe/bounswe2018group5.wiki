@@ -9,7 +9,7 @@ Benefits of Slack:
   * Piazza Bot: In-house bot that sends a notification for each new post [[Enis Simsar]] is awesome 🔥
   * Github Bot: Awesome for tracking GitHub status
   * Polly Bot: Quick polls, right inside slack
-  * Google Bot: Notify about events in our team Calendar such as a meeting. Also, it sends a summary of the current week's events
+  * Google Calendar Bot: Notify about events in our team Calendar such as a meeting. Also, it sends a summary of the current week's events
 * Has channels: Specialized channels makes communication structured
 * Has threads: For further structure
 
