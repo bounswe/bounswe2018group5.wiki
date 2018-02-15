@@ -20,9 +20,9 @@ Note Taker | Enis Simsar
 * [Alp Kaan Usen](https://github.com/bounswe/bounswe2018group5/wiki/alp-kaan-usen)
 * [Muhammed Emin Ayar](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-ayar)
 * [İhsan Berkan Balaban](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban)
-* [Batuhan Enes Çağlayan](https://github.com/bounswe/bounswe2018group5/wiki/batuhan-enes-caglayan)
+* [Batuhan Enes Çağlayan](https://github.com/bounswe/bounswe2018group5/wiki/batuhan-enes-çağlayan)
 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler)
-* [Muhammed Emin Güre](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-gure)
+* [Muhammed Emin Güre](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-güre)
 * [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar)
 
 ### Complementary Meeting Selfie
@@ -40,7 +40,7 @@ Person | Action Item | Deadline
 ------------ | ------------- | -------------
 [Batuhan Enes Çağlayan](https://github.com/bounswe/bounswe2018group5/wiki/batuhan-enes-çağlayan) | Creating a survey about weekly meeting hour. | 23:00, 07.02.2018
 [Enis Simsar](https://github.com/bounswe/bounswe2018group5/wiki/enis-simsar) | Creating a workspace in Slack. Integrating the GitHub repository. Creating a Google Calendar and integrating it into Slack. | 23:00, 07.02.2018
-[Muhammed Emin Güre](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-gure) | Creating a project for our repository. |  23:50, 09.02.2018
+[Muhammed Emin Güre](https://github.com/bounswe/bounswe2018group5/wiki/muhammed-emin-güre) | Creating a project for our repository. |  23:50, 09.02.2018
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Creating GitHub repository assignment page in wiki. |  23:50, 09.02.2018
 Each member | Researching a GitHub repository and analyzing it. | 23:50, 11.02.2018 
 Each member | Creating an issue about creating profile page in wiki page with the surname,  label 'wiki' and assignee her/himself. Creating her/his profile page. | 23:50, 11.02.2018 
