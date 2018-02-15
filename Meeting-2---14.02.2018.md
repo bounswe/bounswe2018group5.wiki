@@ -9,20 +9,21 @@
 * Discuss Project Name.
 * Discuss & document requirements
 	* Identify requirements that need clarification
-* Clarify Team Communication Plan and asking a person to create a communication plan page.
+* Clarify Team Communication Plan and assign a person to create a communication plan page.
 
-## Meeting Details 
+## Meeting Details
+|||
+|---------------|------------|
+|Meeting Time | 18:15 - 19:35|
+|Location | BM Entrance, North Campus|
+|Note Taker | Enis Simsar|
 
-Meeting Time | 18:15 - 19:35
------------- | -------------
-Location | BM Lounge, North Campus
-Note Taker | Enis Simsar
 
 ### Attendees
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel)
 * [[Alp Kaan Usen]]
 * [[Muhammed Emin Ayar]]
-* [İhsan Berkan BALABAN](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban)
+* [İhsan Berkan Balaban](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban)
 * [[Batuhan Enes Çağlayan]]
 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler)
 * [[Muhammed Emin Güre]]
@@ -31,11 +32,18 @@ Note Taker | Enis Simsar
 * [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar)
 
 ### Complementary Meeting Selfie
-Selfie goes here
-![]()
+![](https://i.imgur.com/JVkMIAr.jpg)
+
+## Week in Review
+
+| What did we do good? | What could be done better? |
+----------|-----------
+We found all team members, they're eager to work with us! | Profile pages can't be autolinked because of Turkish characters. Voiced but no one took action :(
+Team is engaged, even making extra effort to research |
+Communication was OK | 
 
 ## Meeting in Minutes
-* We started to this meeting with all members.
+* We started to this meeting with all members. Yay! 💯
 * We talked about previous week tasks which are done in our GitHub Issue page and in Meeting #1 Notes.
 * We decided to change the notation of each GitHub user link.
 	* Now, we will use ```[[First Name {Middle Name} Last Name]]```
@@ -46,21 +54,21 @@ Selfie goes here
 	* Commit Message has to start with a verb in first line. First Line must be a summary of this commit. Then, it must continue with bullets.
  * For initial state of the project, we concluded that current labels are enough but we have not a labels guide. A guide about labels will be added to Wiki.
  * We discussed the project discription. We predicted that the implementation of payment and recommendation will be hard. 
-	 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) sent some links  about freelancer. People that read these documents discussed these documents, others listened them and gave their opinions.
+	 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) sent some links of some known freelancer websites. People that read these documents discussed these documents, others listened them and gave their opinions.
  * After studying last presentation, from the old CmpE352/451 repositories we examined an example of its requirements section. 
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) created a Slack channel about requirements.
 	* We will discuss our requirements in this channel.
 	* We gave an intiutive about how a requirement should be.
-		* Example: ```User Interface > shall support instant messaging```  
+		* Example: `User Interface > shall support instant messaging`
 
 ## Action Items
 Person | Action Item | Deadline
 ------------ | ------------- | -------------
-[[Utku Alhan]], [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar) | Creating an issue about creating profile page in wiki page with the surname, label 'wiki' and assignee her/himself. Creating her/his profile page. | 18:00, 17.02.2018
-[[Alp Kaan Usen]], [[Utku Alhan]] | Writing discuss output about project requirements to Wiki. | 18:00, 18.02.2018
+[[Utku Alhan]], [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar) | Creating an issue about creating profile page in wiki page with the surname, label 'wiki' and assign to himself. Creatw his profile page. | 18:00, 17.02.2018
+[[Alp Kaan Usen]], [[Utku Alhan]] | Write discussed project requirements to Wiki. | 18:00, 18.02.2018
 [[Batuhan Enes Çağlayan]] | Adding a Label Guide Page to Wiki. | 18:00, 17.02.2018
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Adding Team Communication Plan page to Wiki. |  18:00, 17.02.2018
-[Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) | Writing discuss output about issue title, commit message, and wiki style to Wiki. | 18:00, 17.02.2018 
-[[Enis Simsar]] | Adding a Git Tutorial to Wiki. | 18:00 17.02.2018
+[Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) | Write discussion output about issue title, commit message, and wiki style to Wiki. | 18:00, 17.02.2018 
+[[Enis Simsar]] | Add a -simple- Git Tutorial to Wiki. | 18:00 17.02.2018
 Each member | Reading the project critically, before customer meeting. | 14:00, 15.02.2018 
-Each member | Researching about issue title, commit message, and wiki style. Discussing with the Team. | 23:50, 15.02.2018 
+Each member | Research issue title, commit message, and wiki styles. Discuss with the Team. | 23:50, 15.02.2018 
