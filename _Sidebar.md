@@ -16,6 +16,9 @@
 * [[Team Communication Plan]]
 * [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 
+## Guide
+* [Issues](https://github.com/bounswe/bounswe2018group5/wiki/Issues)
+
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
 * [Alp Kaan Usen](https://github.com/bounswe/bounswe2018group5/wiki/alp-kaan-usen)
