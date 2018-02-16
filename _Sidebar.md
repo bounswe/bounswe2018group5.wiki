@@ -15,7 +15,6 @@
 ## Resources
 * [[Team Communication Plan]]
 * [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
-* [Issue, Commit and Wiki Style](https://github.com/bounswe/bounswe2018group5/wiki/Issue-Commit-Wiki-Style)
 
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
