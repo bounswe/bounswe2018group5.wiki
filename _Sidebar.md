@@ -18,6 +18,7 @@
 
 ## Guide
 * [Issues](https://github.com/bounswe/bounswe2018group5/wiki/Issues)
+* [Commits](https://github.com/bounswe/bounswe2018group5/wiki/Commits)
 
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
