@@ -5,7 +5,7 @@ Medium|Attendees|Purpose|Time
 BM Lounge | Every member | Weekly meeting, sync, plan ahead | Every Wednesday @ 18:15
 Slack | Every member | Regular communication about the project (and sometimes memes) | 7/24
 GitHub | Every member | Discussions that need publicity | 7/24
-Hangouts | Whoever needs to | If a member requires assistance or can't attend the weekly meeting | *NULL*
+Hangouts | Whoever needs to | If a member requires assistance or can't attend the weekly meeting | **NULL**
 Whatsapp | Every member | If a member is unreachable via other means | 7/24
 
 # Extended
