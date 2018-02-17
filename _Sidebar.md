@@ -16,7 +16,7 @@
 * [[Team Communication Plan]]
 * [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 
-## Guide
+## Guides
 * [Issues](https://github.com/bounswe/bounswe2018group5/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group5/wiki/Commits)
 * [Git Tutorial](https://github.com/bounswe/bounswe2018group5/wiki/Git-Tutorial)
