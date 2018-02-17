@@ -1,4 +1,15 @@
-# Main Channels
+# Summary
+
+|||
+|---|---|
+Who will participate? | Every team member
+Where? | BM Lounge
+When? | Every Wednesday, 18:15
+Purpose? | Weekly review & sync
+
+# Extended
+
+## Main Channels
 
 ### Slack
 is our main communication channel. 💕 We have created an invite link for our public channels [here](https://join.slack.com/t/cmpe-swe-group5/shared_invite/enQtMzE1MzYxNDAzMjgxLTI5NTRjMjRkNjc5MDk2ZWEyYjZlYzJhOGIxZjk4ZGU3M2JhYzg2MzA4ZTA4ODIyOTI5NDFjM2QxODQyMTgyNGQ). Feel free to hop in for a quick convo!
@@ -24,6 +35,6 @@ is our home, warm and sweet. 🏚 Anything that needs publicity will be there.
 
 ---
 
-# Weekly Meetings
+## Weekly Meetings
 
 We have a Weekly meeting **every week, at Wednesday, 18:15, BM Lounge**. Each meeting is public but attend with caution - might get bored. We even bring coffee sometimes! ☕️
