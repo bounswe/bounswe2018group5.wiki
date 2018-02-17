@@ -81,3 +81,68 @@
                 * **1.3.4.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
                 * **1.3.4.2.5.** Clients shall be able to see recommended freelancers, with similar experience, tags and portfolio information to their job offers.
+
+## Non-functional Requirements
+
+* ### 1. Usability
+
+    * **1.1.** The language of the application shall be English.
+
+* ### 2. Availability
+
+    * **2.1.** The system shall have a Web application that supports the latest version of Firefox (currently 58.0.2 Firefox Quantum).
+
+    * **2.2.** The system shall have an Android application that supports the latest version of Android (currently 8.1 
+Android Oreo).
+
+* ### 3. Semantic Tagging
+
+    * **3.1.** The system shall utilize semantic tags in compliance with the latest W3C standards (accessed January 2018).
+
+* ### 4. Third Party Integration
+
+    * **4.1.** Python API shall be used for semantic tagging.
+
+    * **4.2.** Android API shall be used for the native Android app.
+
+    * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
+
+* ### 5. Security
+
+    * **5.1.** The system shall protect user passwords in a database using SHA-256 encryption.
+
+    * **5.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
+
+    * **5.3.** The system shall check user queries for SQL injection attacks.
+
+* ### 6. Reliability
+
+    * **6.1.** The database shall be backed up daily and weekly.
+    
+        * **6.1.1.** Weekly backups shall be full backups.
+
+        * **6.1.2.** Daily backups shall be differential backups.
+
+    * **6.2.** The system should have monthly maintenance period of 3 hours.
+
+    * **6.3.** The system shall recover fully from a crash in at most 24 hours.
+
+    * **6.4.** The system shall have at least 99% uptime.
+
+* ### 7. Scalability
+
+    * **7.1.** The system should handle at least 10000 registered users.
+
+* ### 8. Performance
+
+    * **8.1.** The system should return all queries within at most 5 seconds to users with at least a 1 Mbps internet connection.
+
+    * **8.2.** The system should not have visible lags while scrolling in the Web client.
+
+* ### 9. Payment Methods
+
+    * **9.1.** The system shall use 3D Secure authentication for payments.
+
+* ### 10. Legal
+
+    * **10.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choosing for their projects.
