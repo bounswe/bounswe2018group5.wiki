@@ -10,8 +10,9 @@
 
 ## Meeting Details 
 
-Meeting Time | 18:00 - 19:00
+|||
 ------------ | -------------
+Meeting Time | 18:00 - 19:00
 Location | BM Lounge, North Campus
 Note Taker | Enis Simsar
 
