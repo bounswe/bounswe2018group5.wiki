@@ -1,3 +1,45 @@
+## Glossary
+
+** User. ** A person that opens the Web application or Android client of the system. This person can be registered or unregistered.
+
+** Guest User. ** A user that is unregistered, or not logged in to the system.
+
+** Admin User. ** A user that is especially chosen by the developers, or other Admin Users, in order to maintain the system's content. They have more powers than other users, outlined in the Functional Requirements section below.
+
+** Registered User. ** A user that has logged in to the system. They can be either Freelancers or Clients, explained below.
+
+** Password. ** A string of characters that each Registered User has in order to log in to the system.
+
+** Freelancer. ** A user that wants to do Jobs for Clients in exchange for payment.
+
+** Client. ** A user that wants Jobs to be done by Freelancers.
+
+** Job. ** A set of tasks defined by a Client to be done by a Freelancer of the Client's choosing (provided that the Freelancer has made a Bid for that Job), before a certain deadline of the Client's choosing.
+
+** Job Offer. ** A Job whose Freelancer has not yet been selected by the Client.
+
+** Virtual Wallet. ** A field that signifies how much money a Registered User has in the system.
+
+** Bid. ** The act, performed by Freelancers on Job Offers, showing the Freelancer is interested in taking the Job. Each Bid comes with an amount of money that the Freelancer demands for completing the Job.
+
+** Message. ** A method of communication between two Registered Users, visible only to those two Registered Users and Admin Users.
+
+** Block. ** The act, performed by Admin Users, of suspending any activity by or regarding the blocked party. Registered Users and Job Offers may be blocked.
+
+** Report. ** The act, performed by Registered Users, of calling Admin Users to attention about content violating the Terms of Service.
+
+** Terms of Service. ** The rules of the system that are necessary to accept to become a Registered User, and to comply to keep Registered User status.
+
+** Rate. ** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving integer points between 1 and 5 (inclusive), that corresponds to how well the latter adhered to the Job specifications. This is a one-time occurrence at the end of each completed Job.
+
+** Comment. ** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving feedback about the Job. This is a one-time occurrence at the end of each completed Job.
+
+** Profile Page. ** A page that contains information about a Freelancer.
+
+** Tag. ** A string that signifies some quality of the attached content.
+
+** Portfolio. ** A certain set of Jobs that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
+
 ## Functional Requirements
 
 * ### 1. User requirements
