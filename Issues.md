@@ -16,7 +16,7 @@ Many open source projects use Github Issues as the main medium of communication 
 Its openness and availability is one of their greatest strengths. But some quick tips will make you a much 
 more responsible participant, especially in large projects.
 ## Things to Consider While Opening Issues
-###  DOS
+###  DO'S
 * Do spend extra time writing a good title. It should be short, yet descriptive — similar to the approach 
 of writing a good commit message. Contributors often view Issues in list view where only titles are shown 
 and Issues with bad titles will get ignored.
@@ -36,7 +36,7 @@ separate issue more focused on their needs.
 been resolved!
 * Do add assignees to issues.
 * Do open an issue for a feature request with “Make X better by adding Y because Z”.
-### DON'TS
+### DONT'S
 * Do **not** open an Issue with just “make X better” or “improve X”.
 * Do **not** duplicate the issues.
 * Do **not** tack on “Oh by the way here’s another problem I noticed” to an unrelated Issue.
