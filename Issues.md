@@ -36,7 +36,7 @@ separate issue more focused on their needs.
 been resolved!
 * Do add assignees to issues.
 * Do open an issue for a feature request with “Make X better by adding Y because Z”.
-### DONT'S
+### DON'TS
 * Do **not** open an Issue with just “make X better” or “improve X”.
 * Do **not** duplicate the issues.
 * Do **not** tack on “Oh by the way here’s another problem I noticed” to an unrelated Issue.
