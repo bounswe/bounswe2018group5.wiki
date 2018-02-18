@@ -146,6 +146,10 @@
 
         * **2.3.1.** System shall be able to send notifications to the registered users when there is something important they should know.
 
+    * **2.4. Payment**
+
+        * **2.4.1.** The system shall allow users to use seed payment method.
+
 ## Non-functional Requirements
 
 * ### 1. Usability
@@ -184,6 +188,10 @@
 
     * **5.5.** User account password shall be valid.
 
+    * **5.6.** The system should use a secure method for payments.
+
+        * **5.6.1.** The system should use 3D Secure Payment for payments.
+
 * ### 6. Reliability
 
     * **6.1.** The database shall be backed up daily and weekly.
@@ -208,14 +216,6 @@
 
     * **8.2.** The system should not have visible lag while scrolling in the Web client.
 
-* ### 9. Payment Methods
+* ### 9. Legal
 
-    * **9.1.** The system should use a secure method for payments.
-
-        * **9.1.1.** The system should use 3D Secure Payment for payments.
-
-    * **9.2.** The system shall allow users to use seed payment method.
-
-* ### 10. Legal
-
-    * **10.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choice for their projects.
+    * **9.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choice for their projects.
