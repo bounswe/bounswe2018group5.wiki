@@ -10,6 +10,8 @@
 
 * **Password:** A string of characters that each Registered User has in order to log in to the system.
 
+* **Valid Password:* A Password that consists of at least 8 alphanumeric characters.
+
 * **Freelancer:** A user that wants to take on Projects for Clients in exchange for payment.
 
 * **Client:** A user that wants post Projects to be done by Freelancers.
@@ -172,7 +174,7 @@
 
     * **5.3.** The system shall check user queries for SQL injection attacks.
 
-    * **5.4.** User account email shall be unique and valid.
+    * **5.4.** User account email shall be unique.
 
     * **5.5.** User account password shall be valid.
 
