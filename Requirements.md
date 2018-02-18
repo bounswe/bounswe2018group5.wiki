@@ -141,6 +141,10 @@
         * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects.
 
         * **2.1.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided.
+    
+    * **2.3. Notification**
+
+        * **2.3.1.** System shall be able to send notifications to the registered users when there is something important they should know.
 
 ## Non-functional Requirements
 
