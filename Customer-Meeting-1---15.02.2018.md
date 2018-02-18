@@ -74,8 +74,6 @@
   * No, messaging would be better if it is like mailing system.
 * Will there be a user verification system?
   * Not necessarily but you can do mail verification if you like.
-* After taking a job a user wants to complaint. What kind of complaint mechanism should we have?
-  * Complaint system consists of pre-defined problems. But also an _other_ option with a text box to define the problem.
 * If a user is rated by few people and has high rating it doesn't sounds right to put him on the top of the list. What can we do about this ?
   * To prevent this you can come up with a function which gives a high weight to the number of users rated that person.
 * Should all the communication be through our system?
