@@ -75,7 +75,7 @@
 * Should all the communication be through our system?
   * It would be better that way since it enable us to keep track of the conversations and we can evaluate complaints easily.
 * Should we consider admin as a user type and include it in requirements?
-  * Yes
+  * Yes.
 * Should we exaggerate the requirements part?
   * Write everything you can accomplish and even put some on top of it.
 * How will the payment system work?
