@@ -38,10 +38,6 @@
 
 * **Portfolio:** A certain set of Projects that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
 
-* **Valid E-mail:** An e-mail that has been verified by the system to be correct and in use.
-
-* **
-
 ## Functional Requirements
 
 * ### 1. User requirements
