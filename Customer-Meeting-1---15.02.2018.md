@@ -56,3 +56,29 @@
 	* There should be a recommendation engine that works with the parameters like related tags, budget. Freelancer should also see a digest on the homepage with the jobs from recommendation system.
 * How should be the user roles? Should every user choose a user type?
 	* No. A feature like switching between user types without creating a new user should be available.
+* How will we progress throughout the semester?
+  * We won't be coding this semester. However there may be a homework to learn how to use several APIs. Mainly we will decide requirements, analyse use cases, create use case diagrams etc.
+* How will the application look like to a guest user?
+  * It's up to you. However there should be some differences between a registered user and a guest. It would be better if you have something to attract a guest user though.
+* How will semantic tagging work ?
+  * Every tag has a keyword and a context. You will use some APIs to define these contexts. Recommendation and search mechanisms will use these tags. You should list the results of these mechanisms in a context related system( list the first level relational results first then the second level and so on ). An example would be like this: when user types python you ask the keyword to the API and show the user suggested contexts.
+* After bidding phase of a project is done, can the owner change the project?
+  * If this happens you will suspend the project and send notification to the bidder. If they agree to proceed with the new version project continues.
+* Should the system include instant messaging feature?
+  * No, messaging would be better if it is like mailing system.
+* Will there be a user verification system?
+  * Not necessarily but you can do mail verification if you like.
+* After taking a job a user wants to complaint. What kind of complaint mechanism should we have?
+  * Complaint system consists of pre-defined problems. But also an _other_ option with a text box to define the problem.
+* If a user is rated by few people and has high rating it doesn't sounds right to put him on the top of the list. What can we do about this ?
+  * To prevent this you can come up with a function which gives a high weight to the number of users rated that person.
+* Should all the communication be through our system?
+  * It would be better that way since it enable us to keep track of the conversations and we can evaluate complaints easily.
+* Should we consider admin as a user type and include it in requirements?
+  * Yes
+* Should we exaggerate the requirements part?
+  * Write everything you can accomplish and even put some on top of it.
+* How will the payment system work?
+  * We will simulate a payment system.
+* When creating a job can a user suggest it to a specific user?
+  * Yes.
