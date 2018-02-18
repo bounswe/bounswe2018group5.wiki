@@ -10,7 +10,7 @@
 
 * **Password:** A string of characters that each Registered User has in order to log in to the system.
 
-* **Valid Password:* A Password that consists of at least 8 alphanumeric characters.
+* **Valid Password:** A Password that consists of at least 8 alphanumeric characters.
 
 * **Freelancer:** A user that wants to take on Projects for Clients in exchange for payment.
 
