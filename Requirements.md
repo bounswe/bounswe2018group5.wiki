@@ -10,35 +10,33 @@
 
 * **Password.** A string of characters that each Registered User has in order to log in to the system.
 
-* **Freelancer.** A user that wants to do Jobs for Clients in exchange for payment.
+* **Freelancer.** A user that wants to take on Projects for Clients in exchange for payment.
 
-* **Client.** A user that wants Jobs to be done by Freelancers.
+* **Client.** A user that wants post Projects to be done by Freelancers.
 
-* **Job.** A set of tasks defined by a Client to be done by a Freelancer of the Client's choosing (provided that the Freelancer has made a Bid for that Job), before a certain deadline of the Client's choosing.
-
-* **Job Offer.** A Job whose Freelancer has not yet been selected by the Client.
+* **Project.** A set of tasks defined by a Client to be done by a Freelancer of the Client's choosing (provided that the Freelancer has made a Bid for that Project), before a certain deadline of the Client's choosing.
 
 * **Virtual Wallet.** A field that signifies how much money a Registered User has in the system.
 
-* **Bid.** The act, performed by Freelancers on Job Offers, showing the Freelancer is interested in taking the Job. Each Bid comes with an amount of money that the Freelancer demands for completing the Job.
+* **Bid.** The act, performed by Freelancers on available Projects, showing the Freelancer is interested in taking on the Project. Each Bid comes with an amount of money that the Freelancer demands for completing the Project.
 
 * **Message.** A method of communication between two Registered Users, visible only to those two Registered Users and Admin Users.
 
-* **Block.** The act, performed by Admin Users, of suspending any activity by or regarding the blocked party. Registered Users and Job Offers may be blocked.
+* **Block.** The act, performed by Admin Users, of suspending any activity by or regarding the blocked party. Registered Users and Projects may be blocked.
 
 * **Report.** The act, performed by Registered Users, of calling Admin Users to attention about content violating the Terms of Service.
 
 * **Terms of Service.** The rules of the system that are necessary to accept in order to become a Registered User, and to comply with in order keep Registered User status.
 
-* **Rate.** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving integer points between 1 and 5 (inclusive), that corresponds to how well the latter adhered to the Job specifications. This is a one-time occurrence at the end of each completed Job.
+* **Rate.** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving integer points between 1 and 5 (inclusive), that corresponds to how well the latter adhered to the Project specifications. This is a one-time occurrence at the end of each completed Project.
 
-* **Comment.** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving feedback about the Job. This is a one-time occurrence at the end of each completed Job.
+* **Comment.** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving feedback about the Project. This is a one-time occurrence at the end of each completed Project.
 
 * **Profile Page.** A page that contains information about a Freelancer.
 
 * **Tag.** A string that signifies some quality of the attached content.
 
-* **Portfolio.** A certain set of Jobs that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
+* **Portfolio.** A certain set of Projects that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
 
 ## Functional Requirements
 
@@ -46,23 +44,23 @@
     
     * **1.1. Guest User**
 
-        * **1.1.1.** Guest users shall be able to see the total number of jobs, freelancers, clients and total earnings of freelancers.
+        * **1.1.1.** Guest users shall be able to see the total number of projects, freelancers, clients and total earnings of freelancers.
 
-        * **1.1.2.** Guest users shall be able to view public job offers.
+        * **1.1.2.** Guest users shall be able to view public projects.
 
         * **1.1.3.** Guest users shall be able to sign up anytime.
 
-        * **1.1.4.** Guest users shall be able to search job offers according to client, tags, topic, job status (closed or open), estimated budget and deadline.
+        * **1.1.4.** Guest users shall be able to search projects according to client, tags, topic, project status (closed or open), estimated budget and deadline.
 
         * **1.1.5.** Guest users shall not be able to send messages to registered users, using the messaging system of the platform.
 
         * **1.1.6.** Guest users shall not be able to rate or comment on registered users.
 
-        * **1.1.7.** Guest users shall not be able to report job offers and registered users, and bid on any job offers.
+        * **1.1.7.** Guest users shall not be able to report project and registered users, and bid on any project.
 
     * **1.2. Admin User**
 
-        * **1.2.1.** Admin users shall be able to view any registered user account, job offer, rating, comment and report.
+        * **1.2.1.** Admin users shall be able to view any registered user account, project, rating, comment and report.
 
         * **1.2.2.** Admin users shall be able to block or remove any registered user account.
 
@@ -70,11 +68,11 @@
 
         * **1.2.4.** Admin users shall be able to message any registered user.
 
-        * **1.2.5.** Admin users shall be able to edit, block or remove any job offer.
+        * **1.2.5.** Admin users shall be able to edit, block or remove any project.
 
-        * **1.2.6.** Admin users should be able to generate a report about jobs, freelancers and clients.
+        * **1.2.6.** Admin users should be able to generate a report about projects, freelancers and clients.
 
-        * **1.2.7.** Admin users should be able to search job offers according to client, tags, topic, job status (closed or open), estimated budget and deadline.
+        * **1.2.7.** Admin users should be able to search project according to client, tags, topic, project status (closed or open), estimated budget and deadline.
 
     * **1.3. Registered User**
 
@@ -92,9 +90,9 @@
 
                 * **1.3.4.1.1.** Freelancers shall be able to create a profile page with profile picture, personal information, semantic tags for their interests and skills, and a portfolio.
 
-                * **1.3.4.1.2.** Freelancers shall be able to search for job offers according to client, tags, topic, job status (closed or open), estimated budget and deadline.
+                * **1.3.4.1.2.** Freelancers shall be able to search for projects according to client, tags, topic, project status (closed or open), estimated budget and deadline.
 
-                * **1.3.4.1.3.** Freelancers shall be able to view a job offer in its entirety.
+                * **1.3.4.1.3.** Freelancers shall be able to view a project in its entirety.
 
                 * **1.3.4.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
 
@@ -102,27 +100,27 @@
 
                 * **1.3.4.1.6.** Freelancers shall be able to message any registered user.
 
-                * **1.3.4.1.7.** Freelancers shall be able to report any registered user account and any job offers.
+                * **1.3.4.1.7.** Freelancers shall be able to report any registered user account and any projects.
 
-                * **1.3.4.1.8.** Freelancers shall be able to see recommended job offers according to their personal information.
+                * **1.3.4.1.8.** Freelancers shall be able to see recommended projects according to their personal information.
 
-                * **1.3.4.1.9.** Freelancers shall be only able to rate and comment on a client after a job is finished.
+                * **1.3.4.1.9.** Freelancers shall be only able to rate and comment on a client after a project is finished.
 
                 * **1.3.4.1.10.** Freelancers should be able to connect their LinkedIn profile to their account.
 
             * **1.3.4.2. Client**
 
-                * **1.3.4.2.1.** Clients shall be able to create a job offer with topic, semantic tags, deadline, estimated budget, and also upload attachments about the job.
+                * **1.3.4.2.1.** Clients shall be able to create a project with topic, semantic tags, deadline, estimated budget, and also upload attachments about the project.
 
-                * **1.3.4.2.2.** Clients shall be able to choose a freelancer's bid for a job offer.
+                * **1.3.4.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
-                * **1.3.4.2.3.** Clients shall be able to send a job offer to a specific freelancer.
+                * **1.3.4.2.3.** Clients shall be able to send a project to a specific freelancer.
 
-                * **1.3.4.2.4.** Clients shall be able to change the visibility of their job offers to guest users, choosing either public or private.
+                * **1.3.4.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
 
                 * **1.3.4.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                * **1.3.4.2.5.** Clients shall be able to see recommended freelancers, with similar experience, tags and portfolio information to their job offers.
+                * **1.3.4.2.5.** Clients shall be able to see recommended freelancers, with similar experience, tags and portfolio information to their projects.
 
 ## Non-functional Requirements
 
