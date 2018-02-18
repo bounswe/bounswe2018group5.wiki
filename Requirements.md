@@ -146,8 +146,7 @@
 
     * **2.1.** The system shall have a Web application that supports the latest version of Firefox (currently 58.0.2 Firefox Quantum).
 
-    * **2.2.** The system shall have an Android application that supports the latest version of Android (currently 8.1 
-Android Oreo).
+    * **2.2.** The system shall have an Android application that supports  version 6.0 Android Marshmallow (currently used by 57.7% of Android Users according to February 5, 2018 Dashboard).
 
 * ### 3. Semantic Tagging
 
@@ -159,7 +158,11 @@ Android Oreo).
 
     * **4.2.** Android API shall be used for the native Android app.
 
-    * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
+    * **4.3.** Wikidata API shall be used for fetching semantic tags.
+
+    * **4.4.** Push notifications shall be used to notify users of possible changes of contracts.
+
+    * **4.5.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts.
 
 * ### 5. Security
 
@@ -168,6 +171,10 @@ Android Oreo).
     * **5.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
 
     * **5.3.** The system shall check user queries for SQL injection attacks.
+
+    * **5.4.** User account email shall be unique and valid.
+
+    * **5.5.** User account password shall be valid.
 
 * ### 6. Reliability
 
@@ -189,13 +196,15 @@ Android Oreo).
 
 * ### 8. Performance
 
-    * **8.1.** The system should return all queries within at most 5 seconds to users with at least a 1 Mbps internet connection.
+    * **8.1.** The system should return all queries within at most 5 seconds to users with at least a 8 Mbps internet connection.
 
-    * **8.2.** The system should not have visible lags while scrolling in the Web client.
+    * **8.2.** The system should not have visible lag while scrolling in the Web client.
 
 * ### 9. Payment Methods
 
-    * **9.1.** The system shall use 3D Secure authentication for payments.
+    * **9.1.** The system should use a secure method for payments.
+
+        * **9.1.1.** The system should use 3D Secure Payment for payments.
 
 * ### 10. Legal
 
