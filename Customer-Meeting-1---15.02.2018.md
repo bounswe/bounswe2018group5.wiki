@@ -63,7 +63,7 @@
 * How will semantic tagging work ?
   * Every tag has a keyword and a context. You will use some APIs to define these contexts. Recommendation and search mechanisms will use these tags. You should list the results of these mechanisms in a context related system( list the first level relational results first then the second level and so on ). An example would be like this: when user types python you ask the keyword to the API and show the user suggested contexts.
 * After bidding phase of a project is done, can the owner change the project?
-  * If this happens you will suspend the project and send notification to the bidder. If they agree to proceed with the new version project continues.
+  * If this happens you will suspend the project and send notification to the bidder. If they agree to proceed with the new version, project continues.
 * Should the system include instant messaging feature?
   * No, messaging would be better if it is like mailing system.
 * Will there be a user verification system?
