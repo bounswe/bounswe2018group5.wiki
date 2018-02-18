@@ -148,9 +148,9 @@
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
-* ### 3. Semantic Tagging
+* ### 3. Annotations
 
-    * **3.1.** The system shall utilize semantic tags in compliance with the latest W3C standards (accessed January 2018).
+    * **3.1.** The system shall utilize annotations in compliance with the latest W3C Web Annotation Protocol (accessed January 2018).
 
 * ### 4. Third Party Integration
 
