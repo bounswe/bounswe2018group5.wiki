@@ -29,7 +29,7 @@
 
 ### Some Notes About The Project
 * The main language of the project will be Java or Python.
-* Users can get their portfolio from third party applications.
+* Users can get their portfolio from third-party applications.
 * Instead of a single payment, clients can make seed payments. After a project is done, there will be a link to the project in the both freelancer's and client's page.
 * When a client creates a project the recommendation system will show him a number of freelancers according to his budget. This goes the same for a freelancer meaning when he opens the home page, he should see some recommended projects satisfying his salary range. 
 
@@ -63,21 +63,21 @@
 * How should be the user roles? Should every user choose a user type?
 	* No. A feature like switching between user types without creating a new user should be available.
 * How will we progress throughout the semester?
-  * We won't be coding this semester. However there may be a homework to learn how to use several APIs. Mainly we will decide requirements, analyse use cases, create use case diagrams etc.
+  * We won't be coding this semester. However, there may be a homework to learn how to use several APIs. Mainly we will decide requirements, analyze use cases, create use case diagrams etc.
 * How will the application look like to a guest user?
-  * It's up to you. However there should be some differences between a registered user and a guest. It would be better if you have something to attract a guest user though.
-* How will semantic tagging work ?
-  * Every tag has a keyword and a context. You will use some APIs to define these contexts. Recommendation and search mechanisms will use these tags. You should list the results of these mechanisms in a context related system( list the first level relational results first then the second level and so on ). An example would be like this: when user types python you ask the keyword to the API and show the user suggested contexts.
+  * It's up to you. However, there should be some differences between a registered user and a guest. It would be better if you have something to attract a guest user though.
+* How will semantic tagging work?
+  * Every tag has a keyword and a context. You will use some APIs to define these contexts. Recommendation and search mechanisms will use these tags. You should list the results of these mechanisms in a context related system( list the first level relational results first then the second level and so on ). An example would be like this: when the user types python you ask the keyword to the API and show the user suggested contexts.
 * After bidding phase of a project is done, can the owner change the project?
-  * If this happens you will suspend the project and send notification to the bidder. If they agree to proceed with the new version, project continues.
-* Should the system include instant messaging feature?
+  * If this happens you will suspend the project and send a notification to the bidder. If they agree to proceed with the new version, the project continues.
+* Should the system include the instant messaging feature?
   * No, messaging would be better if it is like mailing system.
 * Will there be a user verification system?
   * Not necessarily but you can do mail verification if you like.
-* If a user is rated by few people and has high rating it doesn't sounds right to put him on the top of the list. What can we do about this ?
+* If a user is rated by few people and has a high rating it doesn't sound right to put him on the top of the list. What can we do about this?
   * To prevent this you can come up with a function which gives a high weight to the number of users rated that person.
 * Should all the communication be through our system?
-  * It would be better that way since it enable us to keep track of the conversations and we can evaluate complaints easily.
+  * It would be better that way since it enables us to keep track of the conversations and we can evaluate complaints easily.
 * Should we consider admin as a user type and include it in requirements?
   * Yes.
 * Should we exaggerate the requirements part?
