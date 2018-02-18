@@ -146,7 +146,7 @@
 
     * **2.1.** The system shall have a Web application that supports the latest version of Firefox (currently 58.0.2 Firefox Quantum).
 
-    * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
+    * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
 * ### 3. Semantic Tagging
 
