@@ -144,7 +144,7 @@
     
     * **2.3. Notification**
 
-        * **2.3.1.** System shall be able to send notifications to the registered users when there is something important they should know.
+        * **2.3.1.** The system shall be able to send notifications to the registered users when there is something important they should know.
 
     * **2.4. Payment**
 
@@ -158,7 +158,7 @@
 
 * ### 2. Availability
 
-    * **2.1.** The system shall have a Web application that supports the latest version of Firefox (currently 58.0.2 Firefox Quantum).
+    * **2.1.** The system shall have a Web application that supports the latest version of Firefox and Chrome.
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
