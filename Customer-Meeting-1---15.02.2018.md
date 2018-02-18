@@ -29,7 +29,7 @@
 
 ### Some Notes About The Project
 * The main language of the project will be Java or Python.
-* User can get his portfolio from third party applications.
+* Users can get their portfolio from third party applications.
 * Instead of a single payment, clients can make seed payments. After a project is done, there will be link to the project in the both freelancer's and client's page.
 * When a client creates a project the recommendation system will show him a number of freelancers according to his budget. This goes the same for a freelancer meaning when he opens the home page, he should see some recommended projects satisfying his salary range. 
 
