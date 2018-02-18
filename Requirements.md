@@ -126,6 +126,8 @@
 
                 * **1.3.4.2.7.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
+                * **1.3.4.2.8.** Clients shall be able to change the details of the project within the bidding period.
+
 * ### 2. System requirements
 
     * **2.1. Search**
@@ -207,6 +209,8 @@
     * **9.1.** The system should use a secure method for payments.
 
         * **9.1.1.** The system should use 3D Secure Payment for payments.
+
+    * **9.2.** The system shall allow users to use seed payment method.
 
 * ### 10. Legal
 
