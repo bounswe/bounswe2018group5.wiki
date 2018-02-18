@@ -4,7 +4,7 @@
 
 * **Guest User:** A user that is unregistered, or not logged in to the system.
 
-* **Admin User:** A user that is especially chosen by the developers, or other Admin Users, in order to maintain the system's content. They have more powers than other users, outlined in the Functional Requirements section below.
+* **Admin User:** A user that is specially chosen by the developers, or other Admin Users, in order to maintain the system's content. They have more powers than other users, outlined in the Functional Requirements section below.
 
 * **Registered User:** A user that has logged in to the system. They can be either Freelancers or Clients, explained below.
 
@@ -18,7 +18,7 @@
 
 * **Virtual Wallet:** A field that signifies how much money a Registered User has in the system.
 
-* **Bid:** The act, performed by Freelancers on available Projects, showing the Freelancer is interested in taking on the Project. Each Bid comes with an amount of money that the Freelancer demands for completing the Project.
+* **Bid:** The act, performed by Freelancers on available Projects, showing the Freelancer is interested in taking on the Project. Each Bid comes with an amount of money that the Freelancer demands completing the Project.
 
 * **Message:** A method of communication between two Registered Users, visible only to those two Registered Users and Admin Users.
 
@@ -56,11 +56,11 @@
 
         * **1.1.6.** Guest users shall not be able to rate or comment on registered users.
 
-        * **1.1.7.** Guest users shall not be able to report project and registered users, and bid on any project.
+        * **1.1.7.** Guest users shall not be able to report project and registered users and bid on any project.
 
     * **1.2. Admin User**
 
-        * **1.2.1.** Admin users shall be able to view any registered user account, project, rating, comment and report.
+        * **1.2.1.** Admin users shall be able to view any registered user account, project, rating, comment, and report.
 
         * **1.2.2.** Admin users shall be able to block or remove any registered user account.
 
@@ -70,19 +70,19 @@
 
         * **1.2.5.** Admin users shall be able to edit, block or remove any project.
 
-        * **1.2.6.** Admin users should be able to generate a report about projects, freelancers and clients.
+        * **1.2.6.** Admin users should be able to generate a report about projects, freelancers, and clients.
 
         * **1.2.7.** Admin users should be able to search for projects.
 
     * **1.3. Registered User**
 
-        * **1.3.1.** Registered users shall be able to login.
+        * **1.3.1.** Registered users shall be able to log in.
 
         * **1.3.2.** Registered users shall be able to update their personal information and password.
 
         * **1.3.3.** Registered users shall have a virtual wallet.
 
-            * **1.3.3.1.** Registered users shall be able deposit money to and withdraw money from their virtual wallet.
+            * **1.3.3.1.** Registered users shall be able to deposit money to and withdraw money from their virtual wallet.
 
         * **1.3.4.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
@@ -110,7 +110,7 @@
 
             * **1.3.4.2. Client**
 
-                * **1.3.4.2.1.** Clients shall be able to create a project with topic, semantic tags, deadline, estimated budget, and also upload attachments about the project.
+                * **1.3.4.2.1.** Clients shall be able to create a project with a topic, semantic tags, deadline, estimated budget, and also upload attachments about the project.
 
                 * **1.3.4.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
@@ -126,15 +126,15 @@
 
     * **2.1. Search**
 
-        * **2.1.1.** System shall allow users to search for projects according to client name, topic, semantic tags, estimated budget, project status and deadline.
+        * **2.1.1.** The system shall allow users to search for projects according to client name, topic, semantic tags, estimated budget, project status and deadline.
 
-        * **2.1.2.** System shall allow users to search for freelancers according to freelancer name and semantic tags.
+        * **2.1.2.** The system shall allow users to search for freelancers according to freelancer name and semantic tags.
 
     * **2.2. Recommendation**
 
-        * **2.1.1.** System shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects.
+        * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects.
 
-        * **2.1.2.** System shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided.
+        * **2.1.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided.
 
 ## Non-functional Requirements
 
@@ -146,7 +146,7 @@
 
     * **2.1.** The system shall have a Web application that supports the latest version of Firefox (currently 58.0.2 Firefox Quantum).
 
-    * **2.2.** The system shall have an Android application that supports  version 6.0 Android Marshmallow (currently used by 57.7% of Android Users according to February 5, 2018 Dashboard).
+    * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
 * ### 3. Semantic Tagging
 
@@ -154,15 +154,13 @@
 
 * ### 4. Third Party Integration
 
-    * **4.1.** Python API shall be used for semantic tagging.
+    * **4.1.** Android API shall be used for the native Android app.
 
-    * **4.2.** Android API shall be used for the native Android app.
+    * **4.2.** Wikidata API shall be used for fetching semantic tags.
 
-    * **4.3.** Wikidata API shall be used for fetching semantic tags.
+    * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
 
-    * **4.4.** Push notifications shall be used to notify users of possible changes of contracts.
-
-    * **4.5.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts.
+    * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
 
 * ### 5. Security
 
@@ -196,7 +194,7 @@
 
 * ### 8. Performance
 
-    * **8.1.** The system should return all queries within at most 5 seconds to users with at least a 8 Mbps internet connection.
+    * **8.1.** The system should return all queries within at most 5 seconds to users with at least an 8 Mbps internet connection.
 
     * **8.2.** The system should not have visible lag while scrolling in the Web client.
 
@@ -208,4 +206,4 @@
 
 * ### 10. Legal
 
-    * **10.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choosing for their projects.
+    * **10.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choice for their projects.
