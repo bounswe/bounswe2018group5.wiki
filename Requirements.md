@@ -120,7 +120,9 @@
 
                 * **1.3.4.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                * **1.3.4.2.5.** Clients shall be able to see recommended freelancers.
+                * **1.3.4.2.6.** Clients shall be able to see recommended freelancers.
+
+                * **1.3.4.2.7.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
 * ### 2. System requirements
 
