@@ -14,11 +14,11 @@
 
 ## Resources
 * [[Team Communication Plan]]
-* [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 
 ## Guides
 * [Issues](https://github.com/bounswe/bounswe2018group5/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group5/wiki/Commits)
+* [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 * [Git Tutorial](https://github.com/bounswe/bounswe2018group5/wiki/Git-Tutorial)
 
 ## Group Members
