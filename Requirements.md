@@ -28,15 +28,15 @@
 
 * **Report:** The act, performed by Registered Users, of calling Admin Users to attention about content violating the Terms of Service.
 
-* **Terms of Service:** The rules of the system that are necessary to accept in order to become a Registered User, and to comply with in order keep Registered User status.
+* **Terms of Service:** The rules of the system that are necessary to accept in order to become a Registered User, and to comply with in order keep Registered User status. (To be defined later.)
 
 * **Rate:** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving integer points between 1 and 5 (inclusive), that corresponds to how well the latter adhered to the Project specifications. This is a one-time occurrence at the end of each completed Project.
 
 * **Comment:** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving feedback about the Project. This is a one-time occurrence at the end of each completed Project.
 
-* **Profile Page:** A page that contains information about a Freelancer.
+* **Profile Page:** A page that contains information about a Freelancer and a Client.
 
-* **Tag:** A string that signifies some quality of the attached content.
+* **Semantic Tag:** A string that signifies some quality of the attached content.
 
 * **Portfolio:** A certain set of Projects that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
 
@@ -72,9 +72,9 @@
 
         * **1.2.5.** Admin users shall be able to edit, block or remove any project.
 
-        * **1.2.6.** Admin users should be able to generate a report about projects, freelancers, and clients.
+        * **1.2.6.** Admin users shall be able to search for projects.
 
-        * **1.2.7.** Admin users should be able to search for projects.
+        * **1.2.7.** Admin users should be able to generate a report about projects, freelancers, and clients.
 
     * **1.3. Registered User**
 
@@ -208,11 +208,11 @@
 
 * ### 7. Scalability
 
-    * **7.1.** The system should handle at least 10000 registered users.
+    * **7.1.** The system should handle at least 10000 online registered users at any time.
 
 * ### 8. Performance
 
-    * **8.1.** The system should return all queries within at most 5 seconds to users with at least an 8 Mbps internet connection.
+    * **8.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
 
     * **8.2.** The system should not have visible lag while scrolling in the Web client.
 
