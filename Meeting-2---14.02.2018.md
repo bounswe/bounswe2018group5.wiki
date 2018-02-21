@@ -64,7 +64,7 @@ Communication was OK |
 ## Action Items
 Person | Action Item | Deadline
 ------------ | ------------- | -------------
-[[Utku Alhan]], [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar) | Creating an issue about creating profile page in wiki page with the surname, label 'wiki' and assign to himself. Creatw his profile page. | 18:00, 17.02.2018
+[[Utku Alhan]], [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kirlar) | Creating an issue about creating profile page in wiki page with the surname, label 'wiki' and assign to himself. Create his profile page. | 18:00, 17.02.2018
 [[Alp Kaan Usen]], [[Utku Alhan]] | Write discussed project requirements to Wiki. | 18:00, 18.02.2018
 [[Batuhan Enes Çağlayan]] | Adding a Label Guide Page to Wiki. | 18:00, 17.02.2018
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Adding Team Communication Plan page to Wiki. |  18:00, 17.02.2018
