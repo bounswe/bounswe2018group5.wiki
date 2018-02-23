@@ -26,6 +26,10 @@
 * [[Utku Alhan]]
 * [[Oğuzhan Kırlar]]
 
+### Complementary Meeting Selfie
+
+![](https://i.imgur.com/sOxh9jG.jpg)
+
 ## Meeting in Minutes
 - We talked about last week's achievements and discussed the effectiveness.
 - Everbody is satisfied with the communication plan, especially Slack.
@@ -58,5 +62,5 @@ Person | Action Item | Deadline
 [[Alp Kaan Usen]], [[Muhammed Emin Ayar]], [[Bahadir Oncel]] | Editing requirements page according to points that we discussed during the meeting. | 18:00, 25.02.2018
 [[Alp Kaan Usen]], [[Muhammed Emin Güre]] | Attending the customer meeting and getting answers to questions specified during the meeting. |  18:00, 22.02.2018
 [[Enis Simsar]], [[Guliz Irem Gokceler]] | Preparing the first draft of the project plan. | 18:00, 23.02.2018 
-[[Enis Simsar]] | Creating GitHub bot for auto labeling the issues. | 18:00 04.03.2018
+[[Enis Simsar]] | Researching GitHub bot for auto labeling the issues. | 18:00 04.03.2018
 Each member | Filling the survey about review meeting time on weekend | 22:00, 23.02.2018 
