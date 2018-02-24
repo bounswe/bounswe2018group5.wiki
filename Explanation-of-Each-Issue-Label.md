@@ -2,7 +2,7 @@ As a team we are going to be using sane labels since default labels that github 
 
 * ### 1.Effort Labels:
    * **1.1. Effort: High**:  Indicates that the issue requires a lot of effort and is very time consuming .
-   * **1.2. Effort: Medium**:  Indicates that the diffuculty of the issue is ??? .
+   * **1.2. Effort: Medium**:  Indicates that the issue is not so much time demanded but still needs some time to be fixed .
    * **1.3. Effort: Low**:  Indicates that the issue is easy to be fixed.
 
 * ### 2.Platform Labels:
