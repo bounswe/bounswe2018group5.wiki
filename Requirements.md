@@ -90,7 +90,15 @@
 
             * **1.3.4.1. Freelancer**
 
-                * **1.3.4.1.1.** Freelancers shall be able to create a profile page with profile picture, personal information, semantic tags for their interests and skills, and a portfolio.
+                * **1.3.4.1.1.** Freelancers shall be able to create a profile page.
+
+                    * **1.3.4.1.1.1.** Freelancers shall be able to add a profile picture to their profile page.
+
+                    * **1.3.4.1.1.2.** Freelancers shall be able to share their personal information on their profile page.
+
+                    * **1.3.4.1.1.3.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
+
+                    * **1.3.4.1.1.4.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
                 * **1.3.4.1.2.** Freelancers shall be able to search for projects.
 
@@ -112,7 +120,17 @@
 
             * **1.3.4.2. Client**
 
-                * **1.3.4.2.1.** Clients shall be able to create a project with a topic, semantic tags, deadline, estimated budget, and also upload attachments about the project.
+                * **1.3.4.2.1.** Clients shall be able to create a project.
+
+                    * **1.3.4.2.1.1.** Clients shall be able to choose a topic for their project.
+
+                    * **1.3.4.2.1.2.** Clients shall be able to choose a deadline for their project.
+
+                    * **1.3.4.2.1.3.** Clients shall be able to specify an estimated budget for their project.
+
+                    * **1.3.4.2.1.4.** Clients shall be able to upload attachments about their project.
+
+                    * **1.3.4.2.1.5.** Clients shall be able to associate semantic tags with their project.
 
                 * **1.3.4.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
@@ -218,4 +236,4 @@
 
 * ### 9. Legal
 
-    * **9.1.** The developers of the system shall not claim ownership of the projects. Clients will be able to choose a license of their choice for their projects.
+    * **9.1.** Clients shall be able to choose a license for their projects.
