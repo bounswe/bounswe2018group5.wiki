@@ -54,11 +54,6 @@
 
         * **1.1.4.** Guest users shall be able to search for projects.
 
-        * **1.1.5.** Guest users shall not be able to send messages to registered users, using the messaging system of the platform.
-
-        * **1.1.6.** Guest users shall not be able to rate or comment on registered users.
-
-        * **1.1.7.** Guest users shall not be able to report project and registered users and bid on any project.
 
     * **1.2. Admin User**
 
@@ -134,7 +129,7 @@
 
                 * **1.3.4.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
-                * **1.3.4.2.3.** Clients shall be able to send a project to a specific freelancer.
+                * **1.3.4.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
 
                 * **1.3.4.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
 
@@ -150,9 +145,25 @@
 
     * **2.1. Search**
 
-        * **2.1.1.** The system shall allow users to search for projects according to client name, topic, semantic tags, estimated budget, project status and deadline.
+        * **2.1.1.** The system shall rank the results for project searches.
 
-        * **2.1.2.** The system shall allow users to search for freelancers according to freelancer name and semantic tags.
+            * **2.1.1.1.** The system shall rank the results for project searches according to client name.
+
+            * **2.1.1.2.** The system shall rank the results for project searches according to topic.
+
+            * **2.1.1.3.** The system shall rank the results for project searches according to associated semantic tags.
+
+            * **2.1.1.4.** The system shall rank the results for project searches according to estimated budget.
+
+            * **2.1.1.5.** The system shall rank the results for project searches according to project status.
+
+            * **2.1.1.6.** The system shall rank the results for project searches according to deadline.
+
+        * **2.1.2.** The system shall rank the results for user searches.
+
+            * **2.1.2.1.** The system shall rank the results for user searches according to user name.
+
+            * **2.1.2.2.** The system shall rank the results for user searches according to associated semantic tags.
 
     * **2.2. Recommendation**
 
