@@ -44,6 +44,7 @@
 
 * **Seed Payment Method:** A payment method where Client sends some part of the total money to the Freelancer when a milestone is reached by the Freelancer.
 
+* **Home Page:** The page that is shown to the Registered User when they log in. 
 
 ## A. Functional Requirements
 
