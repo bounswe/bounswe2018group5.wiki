@@ -86,7 +86,7 @@
         * **1.3.3.** Registered users shall have a virtual wallet.
 
             * **1.3.3.1.** Registered users shall be able to deposit money to and withdraw money from their virtual wallet.
-        * **1.3.4.** Registered users shall be able to search for projects.
+        * **1.3.4.** Registered users shall be able to search for projects and users.
 
         * **1.3.5.** Registered users shall be able to view a project in its entirety
 
@@ -110,7 +110,15 @@
 
                     * **1.3.9.1.1.4.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
-                * **1.3.9.1.2.** Freelancers shall be able to see recommended projects.
+                * **1.3.9.1.2.** Freelancers on their home page:
+
+                    * **1.3.9.1.2.1.** Shall be able to see recommended projects.
+
+                    * **1.3.9.1.2.2.** Shall be able to search for projects and users.
+
+                    * **1.3.9.1.2.3.** Shall be able to reach their profile via a link.
+
+                    * **1.3.9.1.2.4.** Shall be able to see notifications.
 
                 * **1.3.9.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
                 * **1.3.9.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
