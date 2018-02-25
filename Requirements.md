@@ -122,9 +122,7 @@
 
                     * **1.3.11.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
-                * **1.3.11.1.2.** Freelancers on their home page:
-
-                    * **1.3.11.1.2.1.** Shall be able to see recommended projects.
+                * **1.3.11.1.2.** Freelancers shall be able to see recommended projects on their home page.
 
                 * **1.3.11.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
                 * **1.3.11.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
