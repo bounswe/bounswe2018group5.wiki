@@ -106,62 +106,66 @@
 
             * **1.3.9.3.** Shall be able to see his wallet.
 
-        * **1.3.10.** Registered users shall be able to switch between two user types, which are freelancer and client.
+        * **1.3.10.** Registered users shall be able to create a profile page.
 
-            * **1.3.10.1. Freelancer**
+            * **1.3.10.1.** Registered users shall be able to add a profile picture to their profile page.
 
-                * **1.3.10.1.1.** Freelancers shall be able to create a profile page.
+            * **1.3.10.2.** Registered users shall be able to share their personal information on their profile page.
 
-                    * **1.3.10.1.1.1.** Freelancers shall be able to add a profile picture to their profile page.
+        * **1.3.11.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
-                    * **1.3.10.1.1.2.** Freelancers shall be able to share their personal information on their profile page.
+            * **1.3.11.1. Freelancer**
 
-                    * **1.3.10.1.1.3.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
+                * **1.3.11.1.1.** Freelancers shall be able to create a profile page.
 
-                    * **1.3.10.1.1.4.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
+                    * **1.3.11.1.1.1.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
 
-                * **1.3.10.1.2.** Freelancers on their home page:
+                    * **1.3.11.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
-                    * **1.3.10.1.2.1.** Shall be able to see recommended projects.
+                * **1.3.11.1.2.** Freelancers on their home page:
 
-                * **1.3.10.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
-                * **1.3.10.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
+                    * **1.3.11.1.2.1.** Shall be able to see recommended projects.
 
-                * **1.3.10.1.5.** Freelancers should be able to connect their LinkedIn profile to their account.
+                * **1.3.11.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
+                * **1.3.11.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
 
-            * **1.3.10.2. Client**
+                * **1.3.11.1.5.** Freelancers shall be able to choose to add the project to his portfolio after a project is finished.
 
-                * **1.3.10.2.1.** Clients on their home page:
+                * **1.3.11.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
-                    * **1.3.10.2.1.1.** Shall be able to create a project.
+            * **1.3.11.2. Client**
 
-                        * **1.3.10.2.1.1.1.** Clients shall be able to choose a topic for their project.
+                * **1.3.11.2.1.** Clients on their home page:
 
-                        * **1.3.10.2.1.1.2.** Clients shall be able to choose a deadline for their project.
+                    * **1.3.11.2.1.1.** Shall be able to create a project.
 
-                        * **1.3.10.2.1.1.3.** Clients shall be able to specify an estimated budget for their project.
+                        * **1.3.11.2.1.1.1.** Clients shall be able to choose a topic for their project.
 
-                        * **1.3.10.2.1.1.4.** Clients shall be able to upload attachments about their project.
+                        * **1.3.11.2.1.1.2.** Clients shall be able to choose a deadline for their project.
 
-                        * **1.3.10.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
+                        * **1.3.11.2.1.1.3.** Clients shall be able to specify an estimated budget for their project.
 
-                    * **1.3.10.2.1.2.** Shall be able to see recommended freelancers.
+                        * **1.3.11.2.1.1.4.** Clients shall be able to upload attachments about their project.
 
-                    * **1.3.10.2.1.3.** Shall be able to see projects with same or similar semantic tags while creating a project.
+                        * **1.3.11.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
 
-                * **1.3.10.2.2.** Clients shall be able to choose a freelancer's bid for a project.
+                    * **1.3.11.2.1.2.** Shall be able to see recommended freelancers.
 
-                * **1.3.10.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
+                    * **1.3.11.2.1.3.** Shall be able to see projects with same or similar semantic tags while creating a project.
 
-                * **1.3.10.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
+                * **1.3.11.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
-                * **1.3.10.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
+                * **1.3.11.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
 
-                * **1.3.10.2.6.** Clients shall be able to see recommended freelancers.
+                * **1.3.11.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
 
-                * **1.3.10.2.7.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
+                * **1.3.11.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                * **1.3.10.2.8.** Clients shall be able to change the details of the project within the bidding period.
+                * **1.3.11.2.6.** Clients shall be able to see recommended freelancers.
+
+                * **1.3.11.2.7.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
+
+                * **1.3.11.2.8.** Clients shall be able to change the details of the project within the bidding period.
 
 * ### 2. System requirements
 
