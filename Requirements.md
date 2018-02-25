@@ -96,7 +96,13 @@
 
         * **1.3.8.** Registered users shall be able to report any registered user account and any projects.
 
-        * **1.3.9.** 
+        * **1.3.9.** Registered users on their home page:
+
+            * **1.3.9.1.** Shall be able to reach their profile page via a link.
+
+            * **1.3.9.2.** Shall be able to search for projects and users.
+
+            * **1.3.9.3.** Shall be able to see notifications.
 
         * **1.3.10.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
@@ -116,18 +122,13 @@
 
                     * **1.3.10.1.2.1.** Shall be able to see recommended projects.
 
-                    * **1.3.10.1.2.2.** Shall be able to search for projects and users.
-
-                    * **1.3.10.1.2.3.** Shall be able to reach their profile via a link.
-
-                    * **1.3.10.1.2.4.** Shall be able to see notifications.
-
                 * **1.3.10.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
                 * **1.3.10.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
 
                 * **1.3.10.1.5.** Freelancers should be able to connect their LinkedIn profile to their account.
 
             * **1.3.10.2. Client**
+
                 * **1.3.10.2.1.** Clients on their home page:
 
                     * **1.3.10.2.1.1.** Shall be able to create a project.
@@ -145,10 +146,6 @@
                     * **1.3.10.2.1.2.** Shall be able to see recommended freelancers.
 
                     * **1.3.10.2.1.3.** Shall be able to see projects with same or similar semantic tags.
-
-                    * **1.3.10.2.1.3.** Shall be able to reach their profile page via a link.
-
-                    * **1.3.10.2.1.3.** Shall be able to see notifications.
 
                 * **1.3.10.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
