@@ -40,9 +40,9 @@
 
 * **Semantic Tag:** A string that signifies some quality of the attached content.
 
-* **Portfolio:** A certain set of Projects that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
+* **Portfolio:** A certain set of Projects that were completed by a Freelancer and past experience of the Freelancer , that the Freelancer chooses to display on their Profile Page.
 
-* **Seed Payment Method:** A payment method where client sends some part of the total money to the freelancer when a milestone is reached by the freelancer.
+* **Seed Payment Method:** A payment method where Client sends some part of the total money to the Freelancer when a milestone is reached by the Freelancer.
 
 
 ## A. Functional Requirements
