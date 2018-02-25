@@ -9,6 +9,14 @@ Stay tuned for awesome advancements!
 
 ## Timeline
 
+> 21.02.2018 - Our third meeting, again with full attendance 💯
+
+                                             ⬆️
+
+> 19.02.2018 - We made our first presentation, in front of the whole class 🎤
+
+                                             ⬆️
+
 > 14.02.2018 - Happy Valentines Day to our team 💕 Oh, and we gathered for the second time! Our first complete attendance meeting 📈
 
                                              ⬆️ 
