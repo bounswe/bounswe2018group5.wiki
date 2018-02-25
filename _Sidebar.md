@@ -12,6 +12,7 @@
 
 ## Project
 * [[Requirements]]
+* [[Project Plan]]
 
 ## Resources
 * [[Team Communication Plan]]
