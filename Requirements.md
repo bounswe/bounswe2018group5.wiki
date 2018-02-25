@@ -104,6 +104,8 @@
 
             * **1.3.9.3.** Shall be able to see notifications.
 
+            * **1.3.9.3.** Shall be able to see his wallet.
+
         * **1.3.10.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
             * **1.3.10.1. Freelancer**
