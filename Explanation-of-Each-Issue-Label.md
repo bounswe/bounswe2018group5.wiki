@@ -1,9 +1,9 @@
 As a team we are going to be using sane labels since default labels that github provides are kind of weak.If you want to learn more about why we prefer using sane labeling system you can also check [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System). We previously had 4 main type of labels which were **status** labels, **priority** labels, **effort** labels and **type** labels however later on we have decided to include  **platform** labels too.
 
 * ### 1.Effort Labels:
-   * **1.1. Effort: High**:  Indicates that the issue requires a lot of effort and is very time consuming .
-   * **1.2. Effort: Medium**:  Indicates that the issue is not so much time demanded but still needs some time to be fixed. 
-   * **1.3. Effort: Low**:  Indicates that the issue is easy to be fixed.
+   * **1.1. Effort: High**:  Indicates that the issue requires a lot of effort and is very time consuming .(For issues which takes more than 1 day to be resolved)
+   * **1.2. Effort: Medium**:  Indicates that the issue is not so much time demanded but still needs some time to be fixed.(For issues which takes around 1 day to be resolved)
+   * **1.3. Effort: Low**:  Indicates that the issue is easy to be fixed.(For issues which takes couple of hours to be resolved)
 
 * ### 2.Platform Labels:
    * **2.1. Platform: Android**:  Indicates that the issue is related to the android development platform .
