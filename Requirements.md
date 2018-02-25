@@ -145,7 +145,7 @@
 
                     * **1.3.10.2.1.2.** Shall be able to see recommended freelancers.
 
-                    * **1.3.10.2.1.3.** Shall be able to see projects with same or similar semantic tags.
+                    * **1.3.10.2.1.3.** Shall be able to see projects with same or similar semantic tags while creating a project.
 
                 * **1.3.10.2.2.** Clients shall be able to choose a freelancer's bid for a project.
 
