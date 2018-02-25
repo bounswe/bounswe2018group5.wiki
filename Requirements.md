@@ -18,6 +18,8 @@
 
 * **Project:** A set of tasks defined by a Client to be done by a Freelancer of the Client's choosing (provided that the Freelancer has made a Bid for that Project), before a certain deadline of the Client's choosing.
 
+* **In Progress Project:** A project that has been assigned to a freelancer; a project which the owner (client) chose a freelancer who bidded for it 
+
 * **Virtual Wallet:** A field that signifies how much money a Registered User has in the system.
 
 * **Bid:** The act, performed by Freelancers on available Projects, showing the Freelancer is interested in taking on the Project. Each Bid comes with an amount of money that the Freelancer demands completing the Project.
@@ -40,7 +42,7 @@
 
 * **Portfolio:** A certain set of Projects that were completed by a Freelancer, that the Freelancer chooses to display on their Profile Page.
 
-## Functional Requirements
+## A. Functional Requirements
 
 * ### 1. User requirements
     
@@ -173,13 +175,22 @@
     
     * **2.3. Notification**
 
-        * **2.3.1.** The system shall be able to send notifications to the registered users when there is something important they should know.
+        * **2.3.1.** The system shall be able to send notifications to:
+          * **2.3.1.1.** the freelancer, when:
+             * **2.3.1.1.1.** a project that the freelancer bidded finished its bidding period, or the freelancer won the bid for a project that they bidded.
+             * **2.3.1.1.2.** the freelancer got a message from a registered user.
+             * **2.3.1.1.3.** a client notified the freelancer about a project.
+             * **2.3.1.1.4.** a project that the freelancer is involved in changed status.
+         * **2.3.1.2.** the client, when:
+             * **2.3.1.2.1.** a freelancer bidded to a project that the client opened.
+             * **2.3.1.2.2.** the client got a message from a registered user.
+             * **2.3.1.2.3.** an in progress project that the client owns changed status.
 
     * **2.4. Payment**
 
         * **2.4.1.** The system shall allow users to use seed payment method.
 
-## Non-functional Requirements
+## B. Non-functional Requirements
 
 * ### 1. Usability
 
@@ -187,7 +198,11 @@
 
 * ### 2. Availability
 
-    * **2.1.** The system shall have a Web application that supports the latest version of Firefox and Chrome.
+    * **2.1.** The system shall have a Web application that supports:
+
+      * **2.1.1.** Chrome browser version 63 and up
+      * **2.1.2.** Firefox browser version 58 and up
+      * **2.1.3.** Opera browser version 50 and up
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
@@ -202,6 +217,8 @@
     * **4.2.** Wikidata API shall be used for fetching semantic tags.
 
     * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
+      * **4.3.1.** Chrome push notifications API for Web
+      * **4.3.2.** Google push notifications API for Android 
 
     * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
 
@@ -211,15 +228,13 @@
 
     * **5.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
 
-    * **5.3.** The system shall check user queries for SQL injection attacks.
+    * **5.3.** The system shall check user queries against SQL injection attacks.
 
     * **5.4.** User account email shall be unique.
 
     * **5.5.** User account password shall be valid.
 
-    * **5.6.** The system should use a secure method for payments.
-
-        * **5.6.1.** The system should use 3D Secure Payment for payments.
+    * **5.6.** The system should use 3D Secure Payment for payments.
 
 * ### 6. Reliability
 
@@ -243,7 +258,7 @@
 
     * **8.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
 
-    * **8.2.** The system should not have visible lag while scrolling in the Web client.
+    * **8.2.** The system should draw every in frame at most 33ms (1000 ms/30 fps) to avoid being perceived as laggy.
 
 * ### 9. Legal
 
