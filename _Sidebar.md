@@ -21,7 +21,7 @@
 * [Commits](https://github.com/bounswe/bounswe2018group5/wiki/Commits)
 * [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 * [Git Tutorial](https://github.com/bounswe/bounswe2018group5/wiki/Git-Tutorial)
-* [Explanation Of Each Issue Label](https://github.com/bounswe/bounswe2018group5/wiki/Explanation-of-Each-Issue-Label)
+
 
 
 
