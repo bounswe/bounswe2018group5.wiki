@@ -104,7 +104,7 @@
 
             * **1.3.9.3.** Shall be able to see notifications.
 
-            * **1.3.9.3.** Shall be able to access his wallet.
+            * **1.3.9.3.** Shall be able to access their wallet.
 
         * **1.3.10.** Registered users shall be able to create a profile page.
 
