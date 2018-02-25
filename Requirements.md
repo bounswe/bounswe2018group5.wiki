@@ -98,13 +98,13 @@
 
         * **1.3.9.** Registered users on their home page:
 
-            * **1.3.9.1.** Shall be able to reach their profile page via a link.
+            * **1.3.9.1.** Shall be able to access their profile page via a link.
 
             * **1.3.9.2.** Shall be able to search for projects and users.
 
             * **1.3.9.3.** Shall be able to see notifications.
 
-            * **1.3.9.3.** Shall be able to see his wallet.
+            * **1.3.9.3.** Shall be able to access his wallet.
 
         * **1.3.10.** Registered users shall be able to create a profile page.
 
