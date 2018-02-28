@@ -6,6 +6,7 @@
 * [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-2---14.02.2018) 
 * [[Customer Meeting 1 - 15.02.2018]]
 * [[Meeting 3 - 21.02.2018]]
+* [Meeting 4 - 28.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-4-28.02.2018)
 
 ## Assignments
 * [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
