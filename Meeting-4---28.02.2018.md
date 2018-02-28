@@ -27,7 +27,7 @@
 * [[Oğuzhan Kırlar]]
 
 ### Complementary Meeting Selfie
-![](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+![](https://imgur.com/your_link_here_pls)
 
 ## Week in Review
 
