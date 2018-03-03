@@ -59,6 +59,7 @@
         * **1.1.3.** Guest users shall be able to sign up anytime.
 
         * **1.1.4.** Guest users shall be able to search for projects.
+            *  **1.1.4.1.** Guest users should be able to filter the searching results according to the rating and the price.
 
 
     * **1.2. Admin User**
@@ -87,6 +88,7 @@
 
             * **1.3.3.1.** Registered users shall be able to deposit money to and withdraw money from their virtual wallet.
         * **1.3.4.** Registered users shall be able to search for projects and users.
+            * **1.3.4.1.** Registered users should be able to filter the searching results according to the rating and the price.
 
         * **1.3.5.** Registered users shall be able to view a project in its entirety
 
@@ -243,6 +245,8 @@
       * **4.3.2.** Google push notifications API for Android 
 
     * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
+
+    * **4.5.** Smart Moderation API shall be used for preventing swear words on the user's comments.
 
 * ### 5. Security
 
