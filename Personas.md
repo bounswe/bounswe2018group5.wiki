@@ -1,0 +1,83 @@
+# Berkcan - The Frontend Developer
+
+![](https://i.imgur.com/QJCWHl4.png)
+
+## Demographics
+
+* Bogazici University CMPE Senior Student
+* Loves Javascript / Angular.js
+* 21 years old
+* Registered to the system as freelancer
+
+## Goals
+
+* Wants to earn money from freelancer projects
+* Wants to find projects that fits his portfolio
+
+## Corresponding User Story
+
+    As a freelancer, Berkcan can find appropriate projects from searching angular tag so that he can bid to the projects
+
+### Definition of Done
+
+* Able to search with tags
+* Able to filter search results
+* Able to see project budget
+* Able to bid to the project
+
+# Mete - The Ambitious Entrepreneur
+
+![](https://i.imgur.com/tMMUJaF.png)
+
+## Demographics
+
+* Bogazici University Management 2016 Graduate
+* Has limited budget for projects
+* 26 years old
+* Registered to the system as client
+
+## Goals
+
+* Wants to get his unicorn app implemented
+* Wants to find a cheap freelancer for his startup
+
+## Corresponding User Story
+
+     As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented
+
+### Definition of Done
+
+* Able to post projects
+* Able to get bids for his projects
+* Able to see the profiles of the freelancers
+
+# Nazli - The Extrovert Designer
+
+![](https://i.imgur.com/U5mar2m.png)
+
+## Demographics
+
+* Unemployed
+* 27 years old
+* Talented UI/UX designer
+* Freelancer
+
+## Goals
+
+* Wants to find a platform to take jobs as freelancer
+* Wants this platform to be trustworthy for payments
+* Wants this platform to be trustworthy for project management
+
+## Corresponding User Story
+
+     As a guest, Nazli can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that she can trust the platform and sign up
+
+### Definition of Done
+
+* Able to see system statistics
+   * Able to see total number of projects
+   * Able to see total number of clients
+   * Able to see total number of freelancers
+* Able to see most bided projects
+* Able to see implemented payment protocols
+* Able to see user testimonials
