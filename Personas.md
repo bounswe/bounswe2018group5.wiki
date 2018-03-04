@@ -16,7 +16,7 @@
 
 ## Corresponding User Story
 
-    As a freelancer, Berkcan can find appropriate projects from searching angular tag so that he can bid to the projects
+> As a freelancer, Berkcan can find appropriate projects from searching `angular` tag so that he can bid to the projects
 
 ### Definition of Done
 
@@ -43,7 +43,7 @@
 
 ## Corresponding User Story
 
-     As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented
+> As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented
 
 ### Definition of Done
 
@@ -70,7 +70,7 @@
 
 ## Corresponding User Story
 
-     As a guest, Nazli can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that she can trust the platform and sign up
+> As a guest, Nazli can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that she can trust the platform and sign up
 
 ### Definition of Done
 
