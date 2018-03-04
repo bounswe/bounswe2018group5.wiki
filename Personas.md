@@ -7,23 +7,23 @@
 * Bogazici University CMPE Senior Student
 * Loves Javascript / Angular.js
 * 21 years old
-* Registered to the system as freelancer
+* Registered to the system as a freelancer
 
 ## Goals
 
 * Wants to earn money from freelancer projects
-* Wants to find projects that fits his portfolio
+* Wants to find projects that fit his portfolio
 
 ## Corresponding User Story
 
 > As a freelancer, Berkcan can find appropriate projects from searching `angular` tag so that he can bid to the projects
 
-### Definition of Done
+### Definition of Done (Acceptance Criteria)
 
 * Able to search with tags
 * Able to filter search results
 * Able to see project budget
-* Able to bid to the project
+* Able to bid on the project
 
 # Mete - The Ambitious Entrepreneur
 
@@ -34,7 +34,7 @@
 * Bogazici University Management 2016 Graduate
 * Has limited budget for projects
 * 26 years old
-* Registered to the system as client
+* Registered to the system as a client
 
 ## Goals
 
@@ -45,7 +45,7 @@
 
 > As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented
 
-### Definition of Done
+### Definition of Done (Acceptance Criteria)
 
 * Able to post projects
 * Able to get bids for his projects
@@ -64,7 +64,7 @@
 
 ## Goals
 
-* Wants to find a platform to take jobs as freelancer
+* Wants to find a platform to take jobs as a freelancer
 * Wants this platform to be trustworthy for payments
 * Wants this platform to be trustworthy for project management
 
@@ -72,12 +72,12 @@
 
 > As a guest, Nazli can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that she can trust the platform and sign up
 
-### Definition of Done
+### Definition of Done (Acceptance Criteria)
 
 * Able to see system statistics
-   * Able to see total number of projects
-   * Able to see total number of clients
-   * Able to see total number of freelancers
+   * Able to see a total number of projects
+   * Able to see a total number of clients
+   * Able to see a total number of freelancers
 * Able to see most bided projects
 * Able to see implemented payment protocols
 * Able to see user testimonials
