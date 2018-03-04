@@ -26,6 +26,10 @@
 * [[Utku Alhan]]
 * [[Oğuzhan Kırlar]]
 
+### Complementary Meeting Selfie
+
+![](https://i.imgur.com/lrPPbz4.jpg)
+
 ## Week in Review
 
 | What did we do good? | What could be done better? |
