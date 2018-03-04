@@ -1,4 +1,4 @@
-# Berkcan - The Frontend Developer
+# Berkcan - The Backend Developer
 
 ![](https://i.imgur.com/QJCWHl4.png)
 
@@ -6,6 +6,7 @@
 
 * Bogazici University CMPE Senior Student
 * Loves Javascript / Angular.js
+* Likes Python / Django
 * 21 years old
 * Registered to the system as a freelancer
 
@@ -16,7 +17,7 @@
 
 ## Corresponding User Story
 
-> As a freelancer, Berkcan can find appropriate projects from searching `angular` tag so that he can bid to the projects
+> As a freelancer, Berkcan can find appropriate projects from searching `python`, `backend` tags so that he can bid to the projects
 
 ### Definition of Done (Acceptance Criteria)
 
