@@ -17,7 +17,7 @@
 
 ## Corresponding User Story
 
-> As a freelancer, Berkcan can find appropriate projects from searching `python`, `backend` tags so that he can bid to the projects
+> As a freelancer, Berkcan can find appropriate projects from searching `python`, `backend` tags so that he can bid on the projects
 
 ### Definition of Done (Acceptance Criteria)
 
@@ -44,13 +44,15 @@
 
 ## Corresponding User Story
 
-> As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented
+> As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented, finally finish the project, give a comment and rate to the freelancer and display his wallet to pay money.
 
 ### Definition of Done (Acceptance Criteria)
 
 * Able to post projects
 * Able to get bids for his projects
 * Able to see the profiles of the freelancers
+* Able to finish the project and give a rate&comment to the Freelancer
+* Able to see his transactions in his wallet
 
 # Nazli - The Extrovert Designer
 
