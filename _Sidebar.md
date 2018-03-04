@@ -14,7 +14,8 @@
 ## Project
 * [[Requirements]]
 * [[Project Plan]]
-* [[Mockups]]
+* [[Personas]]
+* [[User Stories & Mockups]]
 
 ## Resources
 * [[Team Communication Plan]]
