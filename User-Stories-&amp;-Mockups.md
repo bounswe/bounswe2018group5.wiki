@@ -35,7 +35,7 @@
 
 * Client Homepage
 
-![](https://i.imgur.com/DDtaKTH.png_
+![](https://i.imgur.com/DDtaKTH.png)
 
 * Project Creation
 
