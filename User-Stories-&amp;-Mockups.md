@@ -19,9 +19,6 @@
 
 ![](https://drive.google.com/uc?export=download&id=1t3dYXgKNI190TlyB8IYx1CSBAoUoITtD)
 
-* Evaluation of the project
-![](https://drive.google.com/drive/folders/11fzql2QCppBfDBBLG99XaTjh99mPhFUA)
-
 # User Story 2
 
 > As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented, finally finish the project, give a comment and rate to the freelancer and display his wallet to pay money.
