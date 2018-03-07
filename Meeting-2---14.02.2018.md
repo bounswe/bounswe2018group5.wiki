@@ -29,7 +29,7 @@
 * [[Muhammed Emin Güre]]
 * [[Enis Simsar]]
 * [[Utku Alhan]]
-* [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oguzhan-kırlar)
+* [Oğuzhan Kırlar](https://github.com/bounswe/bounswe2018group5/wiki/oğuzhan-kırlar)
 
 ### Complementary Meeting Selfie
 ![](https://i.imgur.com/JVkMIAr.jpg)
