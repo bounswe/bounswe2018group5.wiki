@@ -1,16 +1,5 @@
 # CmpE 352 & 451 - Group 5 
  
-##  Meeting Notes
-### CmpE 352 Meeting Notes
-* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
-* [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-2---14.02.2018) 
-* [[Customer Meeting 1 - 15.02.2018]]
-* [[Meeting 3 - 21.02.2018]]
-* [[Meeting 4 - 28.02.2018]]
-
-## Assignments
-* [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
-
 ## Project
 * [[Requirements]]
 * [[Project Plan]]
@@ -19,13 +8,22 @@
 
 ## Resources
 * [[Team Communication Plan]]
-
-## Guides
+### Guides
 * [Issues](https://github.com/bounswe/bounswe2018group5/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group5/wiki/Commits)
 * [Label System](https://github.com/bounswe/bounswe2018group5/wiki/Label-System)
 * [Git Tutorial](https://github.com/bounswe/bounswe2018group5/wiki/Git-Tutorial)
 
+## Research
+* [Repository Research](https://github.com/bounswe/bounswe2018group5/wiki/Repository-Resarch)
+
+##  Meeting Notes
+### CmpE 352 Meeting Notes
+* [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
+* [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-2---14.02.2018) 
+* [[Customer Meeting 1 - 15.02.2018]]
+* [[Meeting 3 - 21.02.2018]]
+* [[Meeting 4 - 28.02.2018]]
 
 
 
