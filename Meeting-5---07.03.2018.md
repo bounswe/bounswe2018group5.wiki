@@ -28,7 +28,7 @@
 
 ### Complementary Meeting Selfie
 
-selfie goes here
+![](https://i.imgur.com/7mP6z7F.jpg)
 
 ## Week in Review
 
