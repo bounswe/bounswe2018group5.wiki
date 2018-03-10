@@ -53,6 +53,8 @@
 
 ![](https://i.imgur.com/eOQSQ60.png)
 
+//TODO Add Client accepts the bidder screen here
+
 * Client completes the project and they're taken to the profile rating screen. Here they can rate and comment the freelancer.
 
 ![](https://drive.google.com/uc?export=download&id=1FVKFF6q6Msxmji0dFqGVB5qk6SBXBIEZ)
@@ -78,3 +80,11 @@
 * Scrolling down, the guest can see some user testimonials, implemented payment methods and the most bided projects.
 
 ![](https://i.imgur.com/sy3R6Ui.png)
+
+* Guest searches for some projects to see the platform's structure
+
+![](https://drive.google.com/uc?export=download&id=1xJs5t4seDj4hHmmb3VRn6FWLLj5CJsOj)
+
+* Guest views some projects' details
+
+![](https://drive.google.com/uc?export=download&id=1t3dYXgKNI190TlyB8IYx1CSBAoUoITtD)
