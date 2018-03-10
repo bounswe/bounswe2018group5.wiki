@@ -29,6 +29,7 @@
 ### Complementary Meeting Selfie
 
 ![](https://i.imgur.com/7mP6z7F.jpg)
+Thanks, [Begün](https://github.com/begununal)!
 
 ## Week in Review
 
