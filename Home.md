@@ -9,6 +9,12 @@ Stay tuned for awesome advancements!
 
 ## Timeline
 
+> 07.03.2018 - We welcomed spring as a team with our fifth meeting 🌲 We'll review our whole project this week! ❗️
+<p align="center">⬆️</p>
+
+> 28.02.2018 - Our fourth meeting, discussed mockups! Drawing is fun 🎨
+<p align="center">⬆️</p>
+
 > 21.02.2018 - Our third meeting, again with full attendance 💯
 <p align="center">⬆️</p>
 
