@@ -1,66 +1,80 @@
 # User Story 1
-> As a freelancer, Berkcan can find appropriate projects from searching tags so that he can bid to the projects
+> As a freelancer, I can find appropriate projects from searching tags so that I can bid to the projects
 
 ## Flow
 
-* Login
+### Accompaniment Music 
 
-![](https://drive.google.com/uc?export=download&id=1X4HW6jszrivaQ0VR9CaUM1VPq4d7lujp)
+[Post Malone - rockstar ft. 21 Savage](https://youtu.be/4GFAZBKZVJY?t=12s)
 
-* Freelancer Homepage
+* Freelancer enters to the website. Enters their credientials to login.
+
+![](https://i.imgur.com/8zqHQKZ.png)
+
+* Freelancer is greeted by the homepage. They can see the hottest projects.
 
 ![](https://drive.google.com/uc?export=download&id=1PNiIN2gTliJdsciOItocvaYZavpv-ByI)
 
-* Search
+* Freelancer searches for a project in their capacity.
 
 ![](https://drive.google.com/uc?export=download&id=1xJs5t4seDj4hHmmb3VRn6FWLLj5CJsOj)
 
-* Project View and Bid to project
+* Freelancer clicks on a project and sees the details of it. Here he can bid to the project and see who bided to it before.
 
 ![](https://drive.google.com/uc?export=download&id=1t3dYXgKNI190TlyB8IYx1CSBAoUoITtD)
 
 # User Story 2
 
-> As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented, finally finish the project, give a comment and rate to the freelancer and display his wallet to pay money.
+> As a client, I can post his project and get bids to that I can choose a freelancer to get it implemented, finally finish the project, give a comment and rate to the freelancer and display his wallet to pay money.
 
 ## Flow
 
-* Login
+### Accompaniment Music 
 
-![](https://i.imgur.com/UykkQV7.png)
+[21 Savage - Bank Account](https://www.youtube.com/watch?v=sV2t3tW_JTQ)
 
-* Client Homepage
+* Client opens the Android app (the first time). They are greeted with the login page.
+
+![](https://i.imgur.com/nJEVisM.png)
+
+* Client logs in using their credientials. They see the homepage customized by them with freelancers based on their current and previous posted projects.
 
 ![](https://i.imgur.com/DDtaKTH.png)
 
-* Project Creation
+* Client decides to create a project. Opens the project creation page and enters the details of the project.
 
-![](https://i.imgur.com/eSwp0aq.png)
+![](https://i.imgur.com/IoITJkW.png)
 
-* See Project Bids
+* Client created the project and collects the bids to it.
 
 ![](https://i.imgur.com/64QyGAO.png)
 
-* See Freelancer Profiles
+* Client taps one of the bidders profiles to see it.
 
 ![](https://i.imgur.com/eOQSQ60.png)
 
-* End of the project, finish the project and rate the freelancer
+* Client completes the project and they're taken to the profile rating screen. Here they can rate and comment the freelancer.
 
 ![](https://drive.google.com/uc?export=download&id=1FVKFF6q6Msxmji0dFqGVB5qk6SBXBIEZ)
 
-* Display his wallet
+* Client displays their wallet to see the amount they have usable.
 
 ![](https://drive.google.com/uc?export=download&id=1wGzdgXF5yREoBdp31ft_qLMfnTslMPVL)
 
 # User Story 3
 
-> As a guest, Nazli can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that she can trust the platform and sign up
+> As a guest, I can see statistics about the system, most bided projects, some user testimonials, and payment protocols on the landing page so that I can trust the platform and sign up
 
 ## Flow
 
-* Landing Page
+### Accompaniment Music 
 
-![](https://i.imgur.com/sTlBAoJ.png)
+[Hande Yener - Ya Ya Ya Ya](https://youtu.be/KAbQaTea0bU?t=30s)
+
+* The guest enters the website and is greeted by the landing page. They can see the signup form, search bar and some statistics about the platform.
+
+![](https://i.imgur.com/6VEN04t.png)
+
+* Scrolling down, the guest can see some user testimonials, implemented payment methods and the most bided projects.
 
 ![](https://i.imgur.com/sy3R6Ui.png)
