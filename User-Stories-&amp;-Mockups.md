@@ -83,8 +83,8 @@
 
 * Guest searches for some projects to see the platform's structure
 
-![](https://drive.google.com/uc?export=download&id=1xJs5t4seDj4hHmmb3VRn6FWLLj5CJsOj)
+![](https://drive.google.com/uc?export=download&id=1ZZFs2GuJsvBqXhLbZ2cFlblGT2wdRQ9J)
 
 * Guest views some projects' details
 
-![](https://drive.google.com/uc?export=download&id=1t3dYXgKNI190TlyB8IYx1CSBAoUoITtD)
+![](https://drive.google.com/uc?export=download&id=1X6p2hrfS0QuKXigLVCB0rDIa96-0ARai)
