@@ -6,11 +6,11 @@
 
 ### Plan Table
 
-![](https://i.imgur.com/bBsm6CI.png)
+![](https://drive.google.com/uc?export=download&id=1J5qlz-C0G_VcX-1AeqH1XpJ0Yhx_mvAc)
 
 ### Gantt Chart
 
-![](https://i.imgur.com/dIOqhZd.png)
+![](https://drive.google.com/uc?export=download&id=1WhAQkQ3Lvif4VKelisCHZyOAFNF3Q7tO)
 
 ## CmpE 451
 
