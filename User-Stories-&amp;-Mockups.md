@@ -21,7 +21,7 @@
 
 * Freelancer clicks on a project and sees the details of it. Here he can bid to the project and see who bided to it before.
 
-![](https://drive.google.com/uc?export=download&id=1t3dYXgKNI190TlyB8IYx1CSBAoUoITtD)
+![](https://drive.google.com/uc?export=download&id=1N9vZrHjdOZpNBo1CmHxkzK7inw0uXpCD)
 
 # User Story 2
 
