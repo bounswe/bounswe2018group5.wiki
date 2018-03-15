@@ -56,7 +56,7 @@ Person | Action Item | Deadline
 ------------ | ------------- | -------------
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Match DODs with requirements | No deadline.
 [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) | Add registration to Nazlı's user story | No deadline.
-&nbsp; | Revise and detail discussed requirements | 23.59, 17.03.2018
+[[Batuhan Enes Çağlayan]] | Revise and detail discussed requirements | 23.59, 17.03.2018
 [[Muhammed Emin Güre]], [[Muhammed Emin Ayar]], [[Alp Kaan Usen]], [[Enis Simsar]] | Prepare class diagram | 23.59, 24.03.2018
 Each member | Prepare sequence diagrams | 23.59, 24.03.2018
 [[Utku Alhan]], [[Oğuzhan Kırlar]], [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) | Prepare use case diagram | 23.59, 24.03.2018
