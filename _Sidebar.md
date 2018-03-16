@@ -1,4 +1,4 @@
-# Karpuz
+# Karpuz 🍉
  
 ## Project
 * [[Requirements]]
