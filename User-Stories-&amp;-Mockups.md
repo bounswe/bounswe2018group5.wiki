@@ -88,3 +88,7 @@
 * Guest views some projects' details
 
 ![](https://drive.google.com/uc?export=download&id=1X6p2hrfS0QuKXigLVCB0rDIa96-0ARai)
+
+* Guest decided to register to the platform
+
+![](https://i.imgur.com/8KmmtOb.png)
