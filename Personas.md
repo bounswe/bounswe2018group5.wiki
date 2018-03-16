@@ -21,10 +21,10 @@
 
 ### Definition of Done (Acceptance Criteria)
 
-* Freelancer is able to search with tags
-* Freelancer is able to filter search results
-* Freelancer is able to see project's budget
-* Freelancer is able to bid on the project
+* Freelancer is able to search with tags (A.1.3.4, A.2.1.3)
+* Freelancer is able to filter search results (A.1.3.4.1)
+* Freelancer is able to see project's budget (A.1.3.5)
+* Freelancer is able to bid on the project (A.1.3.11.1.7)
 
 # Mete - The Ambitious Entrepreneur
 
@@ -48,11 +48,11 @@
 
 ### Definition of Done (Acceptance Criteria)
 
-* Client is able to post projects
-* Client is able to get bids for his projects
-* Client is able to see the profiles of the freelancers
-* Client is able to finish the project and give a rate&comment to the Freelancer
-* Client is able to see his transactions in his wallet
+* Client is able to post projects (A.1.3.11.2.1.1)
+* Client is able to get bids for his projects (A.1.3.11.2.2)
+* Client is able to see the profiles of the freelancers (A.1.3.6)
+* Client is able to finish the project and rate & comment to the Freelancer (A.1.3.11.2.7)
+* Client is able to see his transactions in his wallet (A.2.5.1)
 
 # Nazli - The Extrovert Designer
 
@@ -77,10 +77,10 @@
 
 ### Definition of Done (Acceptance Criteria)
 
-* Guest is able to see system statistics
+* Guest is able to see system statistics (A.1.1.1)
    * Guest is able to see a total number of projects
    * Guest is able to see a total number of clients
    * Guest is able to see a total number of freelancers
-* Guest is able to see most bided projects
-* Guest is able to see implemented payment protocols
-* Guest is able to see user testimonials
+* Guest is able to see most bided projects (A.1.1.4)
+* Guest is able to see implemented payment protocols (A.1.1.5)
+* Guest is able to see user testimonials (A.1.1.6)
