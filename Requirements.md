@@ -58,8 +58,14 @@
 
         * **1.1.3.** Guest users shall be able to sign up anytime.
 
-        * **1.1.4.** Guest users shall be able to search for projects.
-            *  **1.1.4.1.** Guest users should be able to filter the searching results according to the rating and the price.
+        * **1.1.4.** Guest users shall be able to see most bided projects.
+
+        * **1.1.5.** Guest users shall be able to see user testimonials.
+
+        * **1.1.6.** Guest users shall be able to see implemented payment methods.
+
+        * **1.1.7.** Guest users shall be able to search for projects.
+            *  **1.1.7.1.** Guest users should be able to filter the searching results according to the rating and the price.
 
 
     * **1.2. Admin User**
@@ -133,6 +139,8 @@
 
                 * **1.3.11.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
+                * **1.3.11.1.7.** Freelancers shall be able to bid on a project.
+
             * **1.3.11.2. Client**
 
                 * **1.3.11.2.1.** Clients on their home page:
@@ -191,6 +199,8 @@
 
             * **2.1.2.2.** The system shall rank the results for user searches according to associated semantic tags.
 
+        * **2.1.3.** The system shall support search with keywords
+
     * **2.2. Recommendation**
 
         * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects.
@@ -213,6 +223,10 @@
     * **2.4. Payment**
 
         * **2.4.1.** The system shall allow users to use seed payment method.
+
+    * **2.5. Wallet**
+
+        * **2.5.1.** The system shall show all the transaction history to the registered users.
 
 ## B. Non-functional Requirements
 
