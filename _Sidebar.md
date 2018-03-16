@@ -1,4 +1,4 @@
-# CmpE 352 & 451 - Group 5 
+# Karpuz
  
 ## Project
 * [[Requirements]]
