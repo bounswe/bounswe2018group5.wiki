@@ -1,13 +1,15 @@
-# Welcome to Group 5's Wiki!
+# Karpuz Wiki! 🍉
 
 ![](http://easywebplans.com/wp-content/uploads/2017/02/maxresdefault.jpg)
-
 
 We're working on our project, very hard! But no project gets build in a week.
 
 Stay tuned for awesome advancements!
 
 ## Timeline
+
+> 14.03.2018 - Too much work to do 📚 In our 6th meeting we discussed some real work, like class diagrams and stuff. Also we got a name now! 🍉
+<p align="center">⬆️</p>
 
 > 07.03.2018 - We welcomed spring as a team with our fifth meeting 🌲 We'll review our whole project this week! ❗️
 <p align="center">⬆️</p>
