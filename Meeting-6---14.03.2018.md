@@ -30,6 +30,7 @@
 
 ### Complementary Meeting Selfie
 
+![](https://i.imgur.com/nQfsr2Q.jpg)
 
 ## Week in Review
 
@@ -61,4 +62,3 @@ Person | Action Item | Deadline
 Each member | Prepare sequence diagrams | 23.59, 24.03.2018
 [[Utku Alhan]], [[Oğuzhan Kırlar]], [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) | Prepare use case diagram | 23.59, 24.03.2018
 [[Alp Kaan Usen]] | Document meeting notes | 18.00, 16.03.2018
-
