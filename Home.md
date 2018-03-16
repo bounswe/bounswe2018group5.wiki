@@ -1,4 +1,4 @@
-# Karpuz Wiki! 🍉
+# Welcome to Karpuz's Wiki! 🍉
 
 ![](http://easywebplans.com/wp-content/uploads/2017/02/maxresdefault.jpg)
 
