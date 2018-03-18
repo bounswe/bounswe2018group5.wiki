@@ -5,6 +5,8 @@
 * [[Project Plan]]
 * [[Personas]]
 * [[User Stories &amp; Mockups]]
+### Diagrams
+* [[Class Diagram]]
 
 ## Resources
 * [[Team Communication Plan]]
