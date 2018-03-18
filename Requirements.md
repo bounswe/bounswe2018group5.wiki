@@ -115,10 +115,16 @@
             * **1.3.9.3.** Shall be able to access their wallet.
 
         * **1.3.10.** Registered users shall be able to create a profile page.
-
+            
             * **1.3.10.1.** Registered users shall be able to add a profile picture to their profile page.
 
             * **1.3.10.2.** Registered users shall be able to share their personal information on their profile page.
+
+                * **1.3.10.2.1.** Registered users shall be able to share their name on their profile page.
+
+                * **1.3.10.2.2.** Registered users shall be able to share their age on their profile page.
+
+                * **1.3.10.2.3.** Registered users shall be able to share their gender on their profile page.
 
         * **1.3.11.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
@@ -140,6 +146,8 @@
                 * **1.3.11.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
                 * **1.3.11.1.7.** Freelancers shall be able to bid on a project.
+                
+                * **1.3.11.1.8.** Freelancers shall be able to see their ongoing projects.
 
             * **1.3.11.2. Client**
 
