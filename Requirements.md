@@ -120,11 +120,13 @@
 
             * **1.3.10.2.** Registered users shall be able to share their personal information on their profile page.
 
-                * **1.3.10.2.1.** Registered users shall be able to share their name on their profile page.
+                * **1.3.10.2.1.** Registered users shall be able to share their name and surname on their profile page.
 
                 * **1.3.10.2.2.** Registered users shall be able to share their age on their profile page.
 
                 * **1.3.10.2.3.** Registered users shall be able to share their gender on their profile page.
+
+                * **1.3.10.2.4.** Registered users shall be able to share a short text about themselves on their profile page.
 
         * **1.3.11.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
