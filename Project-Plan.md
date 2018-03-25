@@ -10,7 +10,7 @@
 
 ### Gantt Chart
 
-![](https://drive.google.com/uc?export=download&id=1AjRmaocXYIuiu8EY1yq8jg683YClYXnP)
+![](https://drive.google.com/uc?export=download&id=1R_aAwknDZcmKbnEVOX6d18lWWRD8YvBw)
 
 ## CmpE 451
 
