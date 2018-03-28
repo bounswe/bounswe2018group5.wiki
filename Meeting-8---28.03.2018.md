@@ -12,7 +12,10 @@
 |Location | BM, A6|
 
 ### Attendees
-* --- Short Meeting ---
+* Bahadir Oncel
+* Emin Ayar
+* Enis Simsar
+* Irem Gokceler
 
 ## Meeting in Minutes
 * We discussed last week's workload. We think that *we should use slack better*
