@@ -7,7 +7,7 @@
 * [[User Stories &amp; Mockups]]
 * **Diagrams**
    * [[Class Diagram]]
-   * [[Sequence Diagram]]
+   * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group5/wiki/Sequence-Diagram)
 
 ## Resources
 * [[Team Communication Plan]]
