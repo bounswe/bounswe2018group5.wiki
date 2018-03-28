@@ -29,7 +29,8 @@
 * [[Meeting 4 - 28.02.2018]]
 * [[Meeting 5 - 07.03.2018]]
 * [[Meeting 6 - 14.03.2018]]
-* [[Meeting 7 - 22.03.2018 (Short Meeting)]]
+* [[Meeting 7 - 22.03.2018]]
+* [[Meeting 8 - 28.03.2018]]
 
 
 
