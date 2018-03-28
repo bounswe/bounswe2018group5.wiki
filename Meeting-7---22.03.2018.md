@@ -15,7 +15,10 @@
 
 
 ### Attendees
-* --- Short Meeting ---
+* [[Alp Kaan Usen]]
+* [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler)
+* [[Muhammed Emin Güre]]
+* [[Enis Simsar]]
 
 
 ## Meeting in Minutes
