@@ -238,8 +238,6 @@
 
         * **2.5.1.** The system shall show all the transaction history to the registered users.
 
-        * **2.5.2.** The system shall allow registered users to add funds to their wallet.
-
 ## B. Non-functional Requirements
 
 * ### 1. Usability
