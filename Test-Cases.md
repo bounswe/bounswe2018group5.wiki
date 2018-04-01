@@ -130,7 +130,7 @@ RECOMMEND_PROJECT_P | See recommended projects | <ul> <li>Go to home page </li> 
 RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Snapchat Clone</li><li>...</li><li>App To See Where My Boyfriend Is</li><ul> |  |
 
 
-# Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING #
+# Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING
 
 **Reference to Requirement:** 1.1.7., 1.2.6., 1.3.4., 2.1.1.6.
 
