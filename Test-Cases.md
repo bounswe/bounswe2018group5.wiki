@@ -122,12 +122,12 @@ BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the p
 
 **Test Date:**
 
-**Preconditions:** Users shall be signed in and in Freelancer mode.<ul><li> For RECOMMEND_PROJECT_P The user shall have python semantic tag and python projects in his/her portfolio. </li><li> For RECOMMEND_PROJECT_A The user shall have android semantic tag and android projects in his/her portfolio. </li><ul>
+**Preconditions:** Users shall be signed in and in Freelancer mode.<ul><li> For RECOMMEND_PROJECT_P The user shall have python semantic tag and python projects in his/her portfolio. </li><li> For RECOMMEND_PROJECT_A The user shall have android semantic tag and android projects in his/her portfolio. </li></ul>
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
 RECOMMEND_PROJECT_P | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Social Media Monitoring Backend API</li><li>...</li><li>Backend To A School APP </li><ul> |  |
-RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Snapchat Clone</li><li>...</li><li>App To See Where My Boyfriend Is</li><ul> |  |
+RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Snapchat Clone</li><li>...</li><li>App To See Where My Boyfriend Is</li></ul> |  |
 
 
 # Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING
