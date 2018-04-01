@@ -207,3 +207,30 @@ Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actu
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
 RECOMMEND_FREELANCERS_JS | Client is offered  with recommended freelancers on home page | 1. Go to home page | None | Recommended Freelancers List: <ul> <li>Ryan O' Reily</li><li>...</li><li>Ivan Locke</li><ul> |  |
 RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on home page | 1. Go to homepage | None | Recommended Freelancers List: <ul> <li>Tony Sopranos</li><li>...</li><li>Ivan Karamazov </li><ul> |  |
+
+# Test Case ID: CONNECT_LINKEDIN_PROFILE #
+
+**Reference to Requirement:** 1.3.11.1.6.
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Connect Linkedin Account
+
+**Designed by:** Güliz İrem Gökçeler
+
+**Tested by:**
+
+**Design Date:** 01/04/2018
+
+**Test Date:**
+
+**Preconditions:**  
+* User shall have a valid Linkedin account and in freelancer mode.
+* User shall be signed in and on his/her profile page. User will see a link to add a Linkedin account to his profile.
+
+| Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
+| --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
+| CONNECT_LINKEDIN_PROFILE_V | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters his/her Linkedin email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mertkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| Connection is succesfull.  |  |  |
+| CONNECT_LINKEDIN_PROFILE_I | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters non-existing email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mrtkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| System will show an error message.   |  |  |
