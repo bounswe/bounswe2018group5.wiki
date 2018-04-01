@@ -122,13 +122,11 @@ BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the p
 
 **Test Date:**
 
-**Preconditions:** Users shall be signed in and in Freelancer mode.<ul><li> For RECOMMEND_PROJECT_P The user shall have python semantic tag and python projects in his/her portfolio. </li><li> For RECOMMEND_PROJECT_A The user shall have android semantic tag and android projects in his/her portfolio. </li><ul>
+**Preconditions:** User shall be signed in and in Freelancer mode. The user shall have python semantic tag and python projects in his/her portfolio. 
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
-RECOMMEND_PROJECT_P | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Social Media Monitoring Backend API</li><li>...</li><li>Backend To A School APP </li><ul> |  |
-RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Snapchat Clone</li><li>...</li><li>App To See Where My Boyfriend Is</li><ul> |  |
-
+RECOMMEND_PROJECT | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Social Media Monitoring Backend API</li><li>...</li><li>Backend To A School APP </li><ul> |  |
 
 # Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING #
 
@@ -154,3 +152,27 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
 | SEARCH_FOR_PROJECTS | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li><li>Select the ranking type</li></ul> | <ul><li>Keyword:"backend"</li><li>Rank by: deadline</li></ul>| Search results will be displayed  |  |  |
 
+# Test Case ID: FINISH_PROJECT_GIVE_COMMENT&RATE
+
+**Reference to Requirement:** 1.3.11.2.7
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Finish Project and Give Comment&Rate
+
+**Designed by:** Enis Simsar
+
+**Tested by:** 
+
+**Design Date:** 01.04.2018
+
+**Test Date:**
+
+**Preconditions:** User shall be signed in and in client mode.
+
+Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
+FINISH_PROJECT_GIVE_COMMENT&RATE_V | Finish the project having a freelancer, and give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with project’s freelancer information.</li> <li>Choose rate and type comment</li> <li>Click send rate&comment button</li> </ul> | <ul> <li>rate: 4.5</li> <li>Comment: “Good Job!”</li> </ul> | Rating will be send and affect the freelancer rating. |  |
+FINISH_PROJECT_GIVE_COMMENT&RATE_I | Finish the project not having a freelancer, and not give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with a message “this project does not have a freelancer”.</li> </ul> |  | Client will not rate. |  |
