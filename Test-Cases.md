@@ -150,5 +150,5 @@ RECOMMEND_PROJECT | See recommended projects | <ul> <li>Go to home page </li> </
 
 | Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
-| SEARCH_FOR_PROJECTS_V | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li><li>Select the ranking type</li></ul> | <ul><li>Keyword:"backend"</li><li>Rank by: deadline</li></ul>| Search results will be displayed  |  |  |
+| SEARCH_FOR_PROJECTS | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li><li>Select the ranking type</li></ul> | <ul><li>Keyword:"backend"</li><li>Rank by: deadline</li></ul>| Search results will be displayed  |  |  |
 
