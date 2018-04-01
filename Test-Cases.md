@@ -136,13 +136,13 @@ RECOMMEND_PROJECT | See recommended projects | <ul> <li>Go to home page </li> </
 
 **Priority:** High
 
-**Title:** Search for Projects by Ranking According to Deadline
+**Title:** Search for Projects by Ranking according to Deadline
 
 **Designed by:** Güliz İrem Gökçeler
 
 **Tested by:**
 
-**Design Date:** 31/03/2018
+**Design Date:** 01/04/2018
 
 **Test Date:**
 
