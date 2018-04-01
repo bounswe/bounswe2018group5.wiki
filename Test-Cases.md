@@ -181,7 +181,7 @@ FINISH_PROJECT_GIVE_COMMENT&RATE_I | Finish the project not having a freelancer,
 
 # Test Case ID: RECOMMEND_FREELANCERS
 
-**Reference to Requirement:** 1.3.11.1.7, 2.3.1.2
+**Reference to Requirement:** 1.3.11.2.6, 2.1.1
 
 **Module Name:** Project
 
