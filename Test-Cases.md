@@ -128,4 +128,27 @@ Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actu
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
 RECOMMEND_PROJECT | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Social Media Monitoring Backend API</li><li>...</li><li>Backend To A School APP </li><ul> |  |
 
+# Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING #
+
+**Reference to Requirement:** 1.1.7., 1.2.6., 1.3.4., 2.1.1.6.
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Search for Projects by Ranking According to Deadline
+
+**Designed by:** Güliz İrem Gökçeler
+
+**Tested by:**
+
+**Design Date:** 31/03/2018
+
+**Test Date:**
+
+**Preconditions:** Every user(registered or guest) is able to do search operation
+
+| Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
+| --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
+| SEARCH_FOR_PROJECTS_V | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li><li>Select the ranking type</li></ul> | <ul><li>Keyword:"backend"</li><li>Rank by: deadline</li></ul>| Search results will be displayed  |  |  |
 
