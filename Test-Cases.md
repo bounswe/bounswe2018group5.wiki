@@ -48,3 +48,29 @@ Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actu
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
 BID_ON_PROJECT_V | Try to bid on a project with valid input | <ul> <li>Open an available project's view page</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Pick me!"</li> </ul> | Bid will be placed |  |
 BID_ON_PROJECT_I | Try to bid on a project with invalid input | <ul> <li>Open an available project's view page</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: -100</li> <li>Note: "I will give you money if you choose me!"</li> </ul> | Bid will not be placed |  |
+
+# Test Case ID: ADD_FUNDS
+
+**Reference to Requirement:** 1.3.3.1.
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Add Funds To The Wallet
+
+**Designed by:** Muhammed Emin Ayar
+
+**Tested by:** 
+
+**Design Date:** 01.04.2018
+
+**Test Date:**
+
+**Preconditions:** User shall be signed in.
+
+Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
+ADD_FUNDS_V | Add funds with valid credit card information | <ul> <li>Go to the wallet page </li> <li> Click on add funds</li> <li> Type the amount of money </li> </ul> | <ul> <li>Credit Card Holder: Mete Kocaman </li> <li>Credit Card Number: 5269 1234 0769 5500 </li> <li> Expiration Date: 07/2022 </li><li> Security Code: 123 </li>| Funds will be added |  |
+ADD_FUNDS_I | Try adding funds with invalid credit card information |<ul> <li>Go to the wallet page </li> <li> Click on add funds</li> <li> Type the amount of money </li> </ul> | <ul> <li>Credit Card Holder: Mete Kocamann </li> <li>Credit Card Number: 5269 1234 0769 550 </li> <li> Expiration Date: 07/2017 </li><li> Security Code: 123 </li>| Funds will not be added |  |
+
