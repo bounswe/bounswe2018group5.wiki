@@ -74,3 +74,33 @@ Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actu
 ADD_FUNDS_V | Add funds with valid credit card information | <ul> <li>Go to the wallet page </li> <li> Click on add funds</li> <li> Type the amount of money </li> </ul> | <ul> <li>Credit Card Holder: Mete Kocaman </li> <li>Credit Card Number: 5269 1234 0769 5500 </li> <li> Expiration Date: 07/2022 </li><li> Security Code: 123 </li>| Funds will be added |  |
 ADD_FUNDS_I | Try adding funds with invalid credit card information |<ul> <li>Go to the wallet page </li> <li> Click on add funds</li> <li> Type the amount of money </li> </ul> | <ul> <li>Credit Card Holder: Mete Kocamann </li> <li>Credit Card Number: 5269 1234 0769 550 </li> <li> Expiration Date: 07/2017 </li><li> Security Code: 123 </li>| Funds will not be added |  |
 
+# Test Case ID: BID_NOTIFICATION
+
+**Reference to Requirement:** 2.3.1.1.1, 2.3.1.2
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Bid Notification
+
+**Designed by:** Alp Kaan Usen
+
+**Tested by:** 
+
+**Design Date:** 01.04.2018
+
+**Test Date:**
+
+**Preconditions:** 
+* Two different users shall be signed in, one in freelancer mode and the other in client mode.
+* For BID_NOTIFICATION_F_W and BID_NOTIFICATION_F_L, freelancer shall have a bid placed on the project that is the subject of the test.
+* For BID_NOTIFICATION_F_W and BID_NOTIFICATION_F_L, there shall be other bids on the project.
+* For BID_NOTIFICATION_C, the freelancer shall not have placed a bid on the project previously.
+
+Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
+BID_NOTIFICATION_F_W | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the freelancer's bid</li> </ul> | - | The freelancer will receive a notification, stating that they have won the bid |  |
+BID_NOTIFICATION_F_L | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the a bid other than the testing freelancer</li> </ul> | - | The freelancer will receive a notification, stating that the bidding period is over |  |
+BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the project | <ul> <li>Open the project view page as the freelancer</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Choose me!"</li> </ul> | The client will receive a notification, stating that a bid has been placed on their project |  |
+
