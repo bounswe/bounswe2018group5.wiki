@@ -178,3 +178,32 @@ Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actu
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
 FINISH_PROJECT_GIVE_COMMENT&RATE_V | Finish the project having a freelancer, and can give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with project’s freelancer information.</li> <li>Choose rate and type comment</li> <li>Click send rate&comment button</li> </ul> | <ul> <li>rate: 4.5</li> <li>Comment: “Good Job!”</li> </ul> | Rating will be send and affect the freelancer rating. |  |
 FINISH_PROJECT_GIVE_COMMENT&RATE_I | Finish the project not having a freelancer, and cannot give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with a message “this project does not have a freelancer”.</li> </ul> |  | Client will not rate. |  |
+
+# Test Case ID: RECOMMEND_FREELANCERS
+
+**Reference to Requirement:** 1.3.11.1.7, 2.3.1.2
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Recommend Freelancers
+
+**Designed by:** Batuhan Enes Çağlayan
+
+**Tested by:** 
+
+**Design Date:** 31.03.2018
+
+**Test Date:**
+
+**Preconditions:** 
+
+* User shall be signed in and in client mode.
+* For RECOMMEND_FREELANCERS_JS, user should have a project with the semantic tag "Javascript" and there should exist a user with the semantic tag "Javascript" in his/her portfolio.
+* For RECOMMEND_FREELANCERS_IOS, user should have a project with the semantic tag "iOS" and there should exist a user with the semantic tag "iOS" in his/her portfolio.
+ 
+Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
+RECOMMEND_FREELANCERS_JS | Client is offered  with recommended freelancers on home page | 1. Go to home page | None | Recommended Freelancers List: <ul> <li>Ryan O' Reily</li><li>...</li><li>Ivan Locke</li><ul> |  |
+RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on home page | 1. Go to homepage | None | Recommended Freelancers List: <ul> <li>Tony Sopranos</li><li>...</li><li>Ivan Karamazov </li><ul> |  |
