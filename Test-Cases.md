@@ -104,3 +104,28 @@ BID_NOTIFICATION_F_W | Notify the freelancer when the project's bidding period h
 BID_NOTIFICATION_F_L | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the a bid other than the testing freelancer</li> </ul> | - | The freelancer will receive a notification, stating that the bidding period is over |  |
 BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the project | <ul> <li>Open the project view page as the freelancer</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Choose me!"</li> </ul> | The client will receive a notification, stating that a bid has been placed on their project |  |
 
+# Test Case ID: RECOMMEND_PROJECTS
+
+**Reference to Requirement:** 1.3.11.1.2  ,  2.1.2
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Recommend Projects To Freelancers
+
+**Designed by:** Muhammed Emin Ayar
+
+**Tested by:** 
+
+**Design Date:** 01.04.2018
+
+**Test Date:**
+
+**Preconditions:** User shall be signed in and in Freelancer mode. The user shall have python semantic tag and python projects in his/her portfolio. 
+
+Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
+------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
+RECOMMEND_PROJECT | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Social Media Monitoring Backend API</li><li>...</li><li>Backend To A School APP </li><ul> |  |
+
+
