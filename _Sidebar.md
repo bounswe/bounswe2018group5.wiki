@@ -5,6 +5,7 @@
 * [[Project Plan]]
 * [[Personas]]
 * [[User Stories &amp; Mockups]]
+* [[Test Cases]]
 * **Diagrams**
    * [[Class Diagram]]
    * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group5/wiki/Sequence-Diagram)
