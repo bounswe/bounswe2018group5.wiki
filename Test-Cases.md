@@ -234,3 +234,34 @@ RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on ho
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
 | CONNECT_LINKEDIN_PROFILE_V | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters his/her Linkedin email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mertkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| Connection is succesfull.  |  |  |
 | CONNECT_LINKEDIN_PROFILE_I | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters non-existing email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mrtkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| System will show an error message.   |  |  |
+
+
+# Test Case ID: SEND_MESSAGE #
+
+**Reference to Requirement:** 1.3.7.
+
+**Module Name:** Project
+
+**Priority:** High
+
+**Title:** Send Message to a User
+
+**Designed by:** Güliz İrem Gökçeler
+
+**Tested by:**
+
+**Design Date:** 01/04/2018
+
+**Test Date:**
+
+**Preconditions:**  
+* User shall be signed in and on his/her profile page.
+* User shall not be blocked by the user whom want to send message.
+* Input username shall be valid and exist on the system.
+
+| Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
+| --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
+| SEND_MESSAGE_V | User wants to send a message to another user. | <ul><li>Clicks on message button </li><li>Enters the username whom message will be sent</li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Deniz Duran"</li><li>Text:"Hello!"</li></ul>| System will send the message succesfully  |  |  |
+| SEND_MESSAGE_I | User tries to send message to a non-existant user | <ul><li>Clicks on message button </li><li>Enters non-existant username </li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Derya Deniz"</li><li>Text:"Hello!"</li></ul>| System will show:"No such an user exists!"   |  |  |
+| SEND_MESSAGE_I | User tries to send message to an user that blocked him earlier. | <ul><li>Clicks on message button </li><li>Enters the username </li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Mete Kocaman"</li><li>Text:"Hello!"</li></ul>| System will show:"You can not message to that user!"   |  |  |
+
