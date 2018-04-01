@@ -55,7 +55,7 @@ BID_ON_PROJECT_I | Try to bid on a project with invalid input | <ul> <li>Open an
 
 **Module Name:** Project
 
-**Priority:** High
+**Priority:** Low
 
 **Title:** Add Funds To The Wallet
 
