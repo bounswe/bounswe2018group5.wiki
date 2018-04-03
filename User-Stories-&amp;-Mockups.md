@@ -47,7 +47,7 @@
 
 * Client created the project and collects the bids to it.
 
-![](https://drive.google.com/uc?export=download&id=1MkI665FL5CkVYVNqngWhsAoMo8kID5br)
+![](https://i.imgur.com/1AhxDub.png)
 
 * Client taps one of the bidders profiles to see it.
 
