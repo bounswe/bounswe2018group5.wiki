@@ -12,4 +12,4 @@ We created some cool features with Twitter API.
 * Get Searched Tweets Based on Query
 * Get Searched Users Based on Query
 
-You can try the app via [http://206.189.48.182](http://206.189.48.182/) or check the code from [KarpuzTwitterApp](https://github.com/bounswe/bounswe2018group5/tree/master/KarpuzTwitterApp) folder above. 
+You can try the app via [http://167.99.40.187/](http://167.99.40.187/) or check the code from [KarpuzTwitterApp](https://github.com/bounswe/bounswe2018group5/tree/master/KarpuzTwitterApp) folder above. 
