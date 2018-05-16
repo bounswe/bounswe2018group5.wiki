@@ -52,21 +52,10 @@
     
     * **1.1. Guest User**
 
-        * **1.1.1.** Guest users shall be able to see the total number of projects, freelancers, clients and total earnings of freelancers.
+        * **1.1.1.** Guest users shall be able to sign up anytime.
 
-        * **1.1.2.** Guest users shall be able to view public projects.
-
-        * **1.1.3.** Guest users shall be able to sign up anytime.
-
-        * **1.1.4.** Guest users shall be able to see most bided projects.
-
-        * **1.1.5.** Guest users shall be able to see user testimonials.
-
-        * **1.1.6.** Guest users shall be able to see implemented payment methods.
-
-        * **1.1.7.** Guest users shall be able to search for projects.
-            *  **1.1.7.1.** Guest users should be able to filter the searching results according to the rating and the price.
-
+        * **1.1.2.** Guest users shall be able to search for projects.
+            *  **1.1.2.1.** Guest users should be able to filter the searching results according to the rating and the price.
 
     * **1.2. Admin User**
 
@@ -138,7 +127,7 @@
 
                     * **1.3.11.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
-                * **1.3.11.1.2.** Freelancers shall be able to see recommended projects on their home page.
+                * **1.3.11.1.2.** Freelancers shall be able to view their ongoing projects.
 
                 * **1.3.11.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
                 * **1.3.11.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
@@ -148,8 +137,6 @@
                 * **1.3.11.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
                 * **1.3.11.1.7.** Freelancers shall be able to bid on a project.
-                
-                * **1.3.11.1.8.** Freelancers shall be able to see their ongoing projects.
 
             * **1.3.11.2. Client**
 
@@ -167,11 +154,9 @@
 
                         * **1.3.11.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
 
-                    * **1.3.11.2.1.2.** Shall be able to see recommended freelancers.
+                    * **1.3.11.2.1.2.** Shall be able to view projects with same or similar semantic tags while creating a project.
 
-                    * **1.3.11.2.1.3.** Shall be able to see projects with same or similar semantic tags while creating a project.
-
-                * **1.3.11.2.2.** Clients shall be able to choose a freelancer's bid for a project.
+                * **1.3.11.2.2.** Clients shall be able to choose a freelancer’s bid for a project.
 
                 * **1.3.11.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
 
@@ -179,11 +164,9 @@
 
                 * **1.3.11.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                * **1.3.11.2.6.** Clients shall be able to see recommended freelancers.
+                * **1.3.11.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
-                * **1.3.11.2.7.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
-
-                * **1.3.11.2.8.** Clients shall be able to change the details of the project within the bidding period.
+                * **1.3.11.2.7.** Clients shall be able to change the details of the project within the bidding period.
 
 * ### 2. System requirements
 
@@ -213,9 +196,9 @@
 
     * **2.2. Recommendation**
 
-        * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects.
+        * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects. The system shall show them on clients' home page.
 
-        * **2.1.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided.
+        * **2.1.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided. The system shall show them on freelancers' home page.
     
     * **2.3. Notification**
 
@@ -237,6 +220,16 @@
     * **2.5. Wallet**
 
         * **2.5.1.** The system shall show all the transaction history to the registered users.
+
+    * **2.6. Landing Page**
+
+        * **2.6.1.** The system shall show the total number of projects, freelancers, clients and total earnings of freelancers.
+
+        * **2.6.2.** The system shall list public projects.
+
+        * **2.6.3.** The system shall list most bided projects.
+
+        * **2.6.4.** The system shall exhibit user testimonials.
 
 ## B. Non-functional Requirements
 
@@ -270,7 +263,7 @@
 
     * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
 
-    * **4.5.** Smart Moderation API shall be used for preventing swear words on the user's comments.
+    * **4.5.** Smart Moderation API shall be used for preventing swear words on the user’s comments.
 
 * ### 5. Security
 
