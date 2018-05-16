@@ -55,6 +55,7 @@ Still doesn't make sense after all? Here, have a look below and check it out you
      * **5.5. Type : Maintenance**:Updating phrasing or wording to make things clearer or removing ambiguity, without changing the functionality.
      * **5.5. Type : Question** :  Indicates that an issue or pull request needs more information.
      * **5.5. Type : Wiki** :  Indicates that an issue is about wiki documentation.
+     * **5.6. Type : Meta** :  This issue is not directly related to the system, but to the tools related to building the system
      
 
 
