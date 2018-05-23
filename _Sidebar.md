@@ -9,6 +9,7 @@
 * **Diagrams**
    * [[Class Diagram]]
    * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group5/wiki/Sequence-Diagram)
+* [Milestone Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-352-report.pdf)
 
 ## Resources
 * [[Team Communication Plan]]
