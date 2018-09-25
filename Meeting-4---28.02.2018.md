@@ -43,12 +43,12 @@ The project plan seems in order | We had difficulties using ProjectLibre - it wa
 * We decided on the milestones, spurred by customer feedback.
 * Each team member decided on their general area of interest (front-end, Android, back-end), and we decided to distribute roles in the project plan accordingly.
 * We discussed the definition and importance of the "persona" concept. Members who didn't attend the class were informed of the concept and the homework.
-        * We talked about acceptance criteria.
-        * We talked about user stories.
+  * We talked about acceptance criteria.
+  * We talked about user stories.
 * A long discussion ensued about the mockup tasks.
-        * We discussed whether to distribute the tasks among 2-3 members, or the whole team.
-        * We discussed whether we should use hand sketches or a collaborative online environment for the first draft of mockups.
-        * The mockup tasks were divided into several pages. These will be uploaded to a Google Docs spreadsheet and each team member will sign up to do the mock-up for each page.
+  * We discussed whether to distribute the tasks among 2-3 members, or the whole team.
+  * We discussed whether we should use hand sketches or a collaborative online environment for the first draft of mockups.
+  * The mockup tasks were divided into several pages. These will be uploaded to a Google Docs spreadsheet and each team member will sign up to do the mock-up for each page.
 * [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) told about her visit to the company that developed [armut.com](http://www.armut.com), and suggested additional requirements.
 
 ## Action Items
