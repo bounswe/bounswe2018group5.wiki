@@ -1,7 +1,7 @@
 # Meeting 1
 
 ## Agenda
-* Warm up after vocation
+* Warm up after vacation
 * Review requirements 
 
 ## Meeting Details 
