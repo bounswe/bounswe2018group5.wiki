@@ -24,6 +24,9 @@
 * [[Twitter API]]
 
 ##  Meeting Notes
+### CmpE 451 Meeting Notes
+* [[Meeting 1 - 25.09.2018]]
+
 ### CmpE 352 Meeting Notes
 * [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
 * [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-2---14.02.2018) 
