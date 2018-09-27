@@ -247,62 +247,58 @@
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
-* ### 3. Annotations
+* ### 3. Third Party Integration
 
-    * **3.1.** The system shall utilize annotations in compliance with the latest W3C Web Annotation Protocol (accessed January 2018).
+    * **3.1.** Android API shall be used for the native Android app.
 
-* ### 4. Third Party Integration
+    * **3.2.** Wikidata API shall be used for fetching semantic tags.
 
-    * **4.1.** Android API shall be used for the native Android app.
+    * **3.3.** Push notifications shall be used to notify users of possible changes of contracts.
+      * **3.3.1.** Chrome push notifications API for Web
+      * **3.3.2.** Google push notifications API for Android 
 
-    * **4.2.** Wikidata API shall be used for fetching semantic tags.
+    * **3.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
 
-    * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
-      * **4.3.1.** Chrome push notifications API for Web
-      * **4.3.2.** Google push notifications API for Android 
+    * **3.5.** Smart Moderation API shall be used for preventing swear words on the user’s comments.
 
-    * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
+* ### 4. Security
 
-    * **4.5.** Smart Moderation API shall be used for preventing swear words on the user’s comments.
+    * **4.1.** The system shall protect user passwords in a database using SHA-256 encryption.
 
-* ### 5. Security
+    * **4.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
 
-    * **5.1.** The system shall protect user passwords in a database using SHA-256 encryption.
+    * **4.3.** The system shall check user queries against SQL injection attacks.
 
-    * **5.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
+    * **4.4.** User account email shall be unique.
 
-    * **5.3.** The system shall check user queries against SQL injection attacks.
+    * **4.5.** User account password shall be valid.
 
-    * **5.4.** User account email shall be unique.
+    * **4.6.** The system should use 3D Secure Payment for payments.
 
-    * **5.5.** User account password shall be valid.
+* ### 5. Reliability
 
-    * **5.6.** The system should use 3D Secure Payment for payments.
-
-* ### 6. Reliability
-
-    * **6.1.** The database shall be backed up daily and weekly.
+    * **5.1.** The database shall be backed up daily and weekly.
     
-        * **6.1.1.** Weekly backups shall be full backups.
+        * **5.1.1.** Weekly backups shall be full backups.
 
-        * **6.1.2.** Daily backups shall be differential backups.
+        * **5.1.2.** Daily backups shall be differential backups.
 
-    * **6.2.** The system should have monthly maintenance period of 3 hours.
+    * **5.2.** The system should have monthly maintenance period of 3 hours.
 
-    * **6.3.** The system shall recover fully from a crash in at most 24 hours.
+    * **5.3.** The system shall recover fully from a crash in at most 24 hours.
 
-    * **6.4.** The system shall have at least 99% uptime.
+    * **5.4.** The system shall have at least 99% uptime.
 
-* ### 7. Scalability
+* ### 6. Scalability
 
-    * **7.1.** The system should handle at least 10000 online registered users at any time.
+    * **6.1.** The system should handle at least 10000 online registered users at any time.
 
-* ### 8. Performance
+* ### 7. Performance
 
-    * **8.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
+    * **7.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
 
-    * **8.2.** The system should draw every in frame at most 33ms (1000 ms/30 fps) to avoid being perceived as laggy.
+    * **7.2.** The system should draw every in frame at most 33ms (1000 ms/30 fps) to avoid being perceived as laggy.
 
-* ### 9. Legal
+* ### 8. Legal
 
-    * **9.1.** Clients shall be able to choose a license for their projects.
+    * **8.1.** Clients shall be able to choose a license for their projects.
