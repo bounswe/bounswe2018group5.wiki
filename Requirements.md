@@ -93,78 +93,82 @@
 
         * **1.3.8.** Registered users shall be able to report any registered user account and any projects.
 
-        * **1.3.9.** Registered users on their home page:
+        * **1.3.9.** Registered users shall be able to annotate project description, title, and attachments.
 
-            * **1.3.9.1.** Shall be able to access their profile page via a link.
+        * **1.3.10.** Registered users shall be able to edit or delete their own annotations.
 
-            * **1.3.9.2.** Shall be able to search for projects and users.
+        * **1.3.11.** Registered users on their home page:
 
-            * **1.3.9.3.** Shall be able to see notifications.
+            * **1.3.11.1.** Shall be able to access their profile page via a link.
 
-            * **1.3.9.3.** Shall be able to access their wallet.
+            * **1.3.11.2.** Shall be able to search for projects and users.
 
-        * **1.3.10.** Registered users shall be able to create a profile page.
+            * **1.3.11.3.** Shall be able to see notifications.
+
+            * **1.3.11.3.** Shall be able to access their wallet.
+
+        * **1.3.12.** Registered users shall be able to create a profile page.
             
-            * **1.3.10.1.** Registered users shall be able to add a profile picture to their profile page.
+            * **1.3.12.1.** Registered users shall be able to add a profile picture to their profile page.
 
-            * **1.3.10.2.** Registered users shall be able to share their personal information on their profile page.
+            * **1.3.12.2.** Registered users shall be able to share their personal information on their profile page.
 
-                * **1.3.10.2.1.** Registered users shall be able to share their name and surname on their profile page.
+                * **1.3.12.2.1.** Registered users shall be able to share their name and surname on their profile page.
 
-                * **1.3.10.2.2.** Registered users shall be able to share their age on their profile page.
+                * **1.3.12.2.2.** Registered users shall be able to share their age on their profile page.
 
-                * **1.3.10.2.3.** Registered users shall be able to share their gender on their profile page.
+                * **1.3.12.2.3.** Registered users shall be able to share their gender on their profile page.
 
-                * **1.3.10.2.4.** Registered users shall be able to share a short text about themselves on their profile page.
+                * **1.3.12.2.4.** Registered users shall be able to share a short text about themselves on their profile page.
 
-        * **1.3.11.** Registered users shall be able to switch between two user types, which are freelancer and client.
+        * **1.3.13.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
-            * **1.3.11.1. Freelancer**
+            * **1.3.13.1. Freelancer**
 
-                * **1.3.11.1.1.** Freelancers shall be able to create a profile page.
+                * **1.3.13.1.1.** Freelancers shall be able to create a profile page.
 
-                    * **1.3.11.1.1.1.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
+                    * **1.3.13.1.1.1.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
 
-                    * **1.3.11.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
+                    * **1.3.13.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
 
-                * **1.3.11.1.2.** Freelancers shall be able to view their ongoing projects.
+                * **1.3.13.1.2.** Freelancers shall be able to view their ongoing projects.
 
-                * **1.3.11.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
-                * **1.3.11.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
+                * **1.3.13.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
+                * **1.3.13.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
 
-                * **1.3.11.1.5.** Freelancers shall be able to choose to add the project to his portfolio after a project is finished.
+                * **1.3.13.1.5.** Freelancers shall be able to choose to add the project to his portfolio after a project is finished.
 
-                * **1.3.11.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
+                * **1.3.13.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
-                * **1.3.11.1.7.** Freelancers shall be able to bid on a project.
+                * **1.3.13.1.7.** Freelancers shall be able to bid on a project.
 
-            * **1.3.11.2. Client**
+            * **1.3.13.2. Client**
 
-                * **1.3.11.2.1.** Clients on their home page:
+                * **1.3.13.2.1.** Clients on their home page:
 
-                    * **1.3.11.2.1.1.** Shall be able to create a project.
+                    * **1.3.13.2.1.1.** Shall be able to create a project.
 
-                        * **1.3.11.2.1.1.1.** Clients shall be able to choose a topic for their project.
+                        * **1.3.13.2.1.1.1.** Clients shall be able to choose a topic for their project.
 
-                        * **1.3.11.2.1.1.2.** Clients shall be able to choose a deadline for their project.
+                        * **1.3.13.2.1.1.2.** Clients shall be able to choose a deadline for their project.
 
-                        * **1.3.11.2.1.1.3.** Clients shall be able to specify an estimated budget for their project.
+                        * **1.3.13.2.1.1.3.** Clients shall be able to specify an estimated budget for their project.
 
-                        * **1.3.11.2.1.1.4.** Clients shall be able to upload attachments about their project.
+                        * **1.3.13.2.1.1.4.** Clients shall be able to upload attachments about their project.
 
-                        * **1.3.11.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
+                        * **1.3.13.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
 
-                    * **1.3.11.2.1.2.** Shall be able to view projects with same or similar semantic tags while creating a project.
+                    * **1.3.13.2.1.2.** Shall be able to view projects with same or similar semantic tags while creating a project.
 
-                * **1.3.11.2.2.** Clients shall be able to choose a freelancer’s bid for a project.
+                * **1.3.13.2.2.** Clients shall be able to choose a freelancer’s bid for a project.
 
-                * **1.3.11.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
+                * **1.3.13.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
 
-                * **1.3.11.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
+                * **1.3.13.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
 
-                * **1.3.11.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
+                * **1.3.13.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                * **1.3.11.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
+                * **1.3.13.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
                 * **1.3.11.2.7.** Clients shall be able to change the details of the project within the bidding period.
 
@@ -247,58 +251,62 @@
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
 
-* ### 3. Third Party Integration
+* ### 3. Annotation
 
-    * **3.1.** Android API shall be used for the native Android app.
+    * **3.1.** The system shall utilize annotations in compliance with the latest W3C Web Annotation Protocol (accessed January 2018).
 
-    * **3.2.** Wikidata API shall be used for fetching semantic tags.
+* ### 4. Third Party Integration
 
-    * **3.3.** Push notifications shall be used to notify users of possible changes of contracts.
-      * **3.3.1.** Chrome push notifications API for Web
-      * **3.3.2.** Google push notifications API for Android 
+    * **4.1.** Android API shall be used for the native Android app.
 
-    * **3.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
+    * **4.2.** Wikidata API shall be used for fetching semantic tags.
 
-    * **3.5.** Smart Moderation API shall be used for preventing swear words on the user’s comments.
+    * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
+      * **4.3.1.** Chrome push notifications API for Web
+      * **4.3.2.** Google push notifications API for Android 
 
-* ### 4. Security
+    * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
 
-    * **4.1.** The system shall protect user passwords in a database using SHA-256 encryption.
+    * **4.5.** Smart Moderation API shall be used for preventing swear words on the user’s comments.
 
-    * **4.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
+* ### 5. Security
 
-    * **4.3.** The system shall check user queries against SQL injection attacks.
+    * **5.1.** The system shall protect user passwords in a database using SHA-256 encryption.
 
-    * **4.4.** User account email shall be unique.
+    * **5.2.** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
 
-    * **4.5.** User account password shall be valid.
+    * **5.3.** The system shall check user queries against SQL injection attacks.
 
-    * **4.6.** The system should use 3D Secure Payment for payments.
+    * **5.4.** User account email shall be unique.
 
-* ### 5. Reliability
+    * **5.5.** User account password shall be valid.
 
-    * **5.1.** The database shall be backed up daily and weekly.
+    * **5.6.** The system should use 3D Secure Payment for payments.
+
+* ### 6. Reliability
+
+    * **6.1.** The database shall be backed up daily and weekly.
     
-        * **5.1.1.** Weekly backups shall be full backups.
+        * **6.1.1.** Weekly backups shall be full backups.
 
-        * **5.1.2.** Daily backups shall be differential backups.
+        * **6.1.2.** Daily backups shall be differential backups.
 
-    * **5.2.** The system should have monthly maintenance period of 3 hours.
+    * **6.2.** The system should have monthly maintenance period of 3 hours.
 
-    * **5.3.** The system shall recover fully from a crash in at most 24 hours.
+    * **6.3.** The system shall recover fully from a crash in at most 24 hours.
 
-    * **5.4.** The system shall have at least 99% uptime.
+    * **6.4.** The system shall have at least 99% uptime.
 
-* ### 6. Scalability
+* ### 7. Scalability
 
-    * **6.1.** The system should handle at least 10000 online registered users at any time.
+    * **7.1.** The system should handle at least 10000 online registered users at any time.
 
-* ### 7. Performance
+* ### 8. Performance
 
-    * **7.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
+    * **8.1.** The system should return all queries within at most 3 seconds to users with at least an 8 Mbps internet connection.
 
-    * **7.2.** The system should draw every in frame at most 33ms (1000 ms/30 fps) to avoid being perceived as laggy.
+    * **8.2.** The system should draw every in frame at most 33ms (1000 ms/30 fps) to avoid being perceived as laggy.
 
-* ### 8. Legal
+* ### 9. Legal
 
-    * **8.1.** Clients shall be able to choose a license for their projects.
+    * **9.1.** Clients shall be able to choose a license for their projects.
