@@ -170,7 +170,7 @@
 
                 * **1.3.13.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
-                * **1.3.11.2.7.** Clients shall be able to change the details of the project within the bidding period.
+                * **1.3.13.2.7.** Clients shall be able to change the details of the project within the bidding period.
 
 * ### 2. System requirements
 
