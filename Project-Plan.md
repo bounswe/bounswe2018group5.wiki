@@ -18,8 +18,8 @@
 
 ### Plan Table
 
-![](https://i.imgur.com/Bdm1Shz.png)
+![](https://drive.google.com/uc?export=download&id=1KXvxrS0d7JG2fUzTrgloFq19lfELNM1C)
 
 ### Gantt Chart
 
-![](https://i.imgur.com/pY4c0d1.png)
+![](https://drive.google.com/uc?export=download&id=1R_aAwknDZcmKbnEVOX6d18lWWRD8YvBw)
