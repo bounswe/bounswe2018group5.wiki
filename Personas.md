@@ -19,12 +19,18 @@
 
 > As a freelancer, Berkcan can find appropriate projects from searching `python`, `backend` tags so that he can bid on the projects
 
+### Annotation User Stories
+
+> As a freelancer, Berkcan can annotate project description so they can have fruitful discussions with his clients
+> As a freelancer, Berkcan can annotate his portfolio so clients can have a better understanding of the projects
+
 ### Definition of Done (Acceptance Criteria)
 
 * Freelancer is able to search with tags (A.1.3.4, A.2.1.3)
 * Freelancer is able to filter search results (A.1.3.4.1)
 * Freelancer is able to see project's budget (A.1.3.5)
 * Freelancer is able to bid on the project (A.1.3.11.1.7)
+* Freelancer is able to annotate portfolio & project description (A.1.3.9)
 
 # Mete - The Ambitious Entrepreneur
 
@@ -46,6 +52,10 @@
 
 > As a client, Mete can post his project and get bids to that he can choose a freelancer to get it implemented, finally finish the project, give a comment and rate to the freelancer and display his wallet to pay money.
 
+### Annotation User Story
+
+> As a client, Mete can annotate project attachments such as mockups and design drafts so he can express his thoughts more clearly
+
 ### Definition of Done (Acceptance Criteria)
 
 * Client is able to post projects (A.1.3.11.2.1.1)
@@ -53,6 +63,7 @@
 * Client is able to see the profiles of the freelancers (A.1.3.6)
 * Client is able to finish the project and rate & comment to the Freelancer (A.1.3.11.2.7)
 * Client is able to see his transactions in his wallet (A.2.5.1)
+* Client is able to annotate project attachments (A.1.3.9)
 
 # Nazli - The Extrovert Designer
 
