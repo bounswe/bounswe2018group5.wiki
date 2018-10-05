@@ -22,6 +22,7 @@
 ### Annotation User Stories
 
 > As a freelancer, Berkcan can annotate project description so they can have fruitful discussions with his clients
+
 > As a freelancer, Berkcan can annotate his portfolio so clients can have a better understanding of the projects
 
 ### Definition of Done (Acceptance Criteria)
