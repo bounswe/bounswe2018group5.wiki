@@ -93,7 +93,7 @@
 
         * **1.3.8.** Registered users shall be able to report any registered user account and any projects.
 
-        * **1.3.9.** Registered users shall be able to annotate project description, title, and attachments.
+        * **1.3.9.** Registered users shall be able to annotate freelancer portfolios, project description, project title, and project attachments.
 
         * **1.3.10.** Registered users shall be able to edit or delete their own annotations.
 
