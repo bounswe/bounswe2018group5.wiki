@@ -22,7 +22,7 @@ Location | BM B4 , North Campus
 * [[Enis Simsar]]
 ,
 ## Meeting in Minutes
-* Determined the developer teams such as [[Alp Kaan Usen]], [[Muhammed Emin Ayar]], [[Muhammed Emin Güre]] are in the Back-End team, [İhsan Berkan Balaban](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban),[[Enis Simsar]], [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) are in the Front-End team and [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel), [[Batuhan Enes Çağlayan]], [[Oğuzhan Kırlar]] are in the Android team
+* Determined the developer teams such as [[Alp Kaan Usen]], [[Muhammed Emin Ayar]], [[Muhammed Emin Güre]] are in the Back-End team, [İhsan Berkan Balaban](https://github.com/bounswe/bounswe2018group5/wiki/ihsan-berkan-balaban), [[Enis Simsar]], [Güliz İrem Gökçeler](https://github.com/bounswe/bounswe2018group5/wiki/guliz-irem-gokceler) are in the Front-End team and [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel), [[Batuhan Enes Çağlayan]], [[Oğuzhan Kırlar]] are in the Android team
 * Discussed which programming languages to use during development process.  
 
 ## Action Items
