@@ -212,7 +212,7 @@
              * **2.3.1.1.2.** the freelancer got a message from a registered user.
              * **2.3.1.1.3.** a client notified the freelancer about a project.
              * **2.3.1.1.4.** a project that the freelancer is involved in changed status.
-         * **2.3.1.2.** the client, when:
+          * **2.3.1.2.** the client, when:
              * **2.3.1.2.1.** a freelancer bidded to a project that the client opened.
              * **2.3.1.2.2.** the client got a message from a registered user.
              * **2.3.1.2.3.** an in progress project that the client owns changed status.
