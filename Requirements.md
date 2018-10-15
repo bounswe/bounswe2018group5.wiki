@@ -6,15 +6,19 @@
 
 * **Admin User:** A user that is specially chosen by the developers, or other Admin Users, in order to maintain the system's content. They have more powers than other users, outlined in the Functional Requirements section below.
 
-* **Registered User:** A user that has logged in to the system. They can be either Freelancers or Clients, explained below.
+* **Registered User:** A user that has logged in to the system. They can choose the role of Freelancer, Client or both.
+
+* **Role of Freelancer:** A role that wants to take on Projects for Clients in exchange for payment.
+
+* **Role of Client:** A role that wants post Projects to be done by Freelancers.
 
 * **Password:** A string of characters that each Registered User has in order to log in to the system.
 
 * **Valid Password:** A Password that consists of at least 8 alphanumeric characters.
 
-* **Freelancer:** A user that wants to take on Projects for Clients in exchange for payment.
+* **Freelancer:** A user whose role is Freelancer.
 
-* **Client:** A user that wants post Projects to be done by Freelancers.
+* **Client:** A user whose role is Client. 
 
 * **Project:** A set of tasks defined by a Client to be done by a Freelancer of the Client's choosing (provided that the Freelancer has made a Bid for that Project), before a certain deadline of the Client's choosing.
 
@@ -36,185 +40,166 @@
 
 * **Comment:** The act, performed by Clients on Freelancers, or by Freelancers on Clients, of giving feedback about the Project. This is a one-time occurrence at the end of each completed Project.
 
-* **Profile Page:** A page that contains information about a Freelancer and a Client.
-
 * **Semantic Tag:** A string that signifies some quality of the attached content.
 
-* **Portfolio:** A certain set of Projects that were completed by a Freelancer and past experience of the Freelancer , that the Freelancer chooses to display on their Profile Page.
+* **Portfolio:** A certain set of Projects that were completed by a Freelancer and past experience of the Freelancer.
 
 * **Seed Payment Method:** A payment method where Client sends some part of the total money to the Freelancer when a milestone is reached by the Freelancer.
-
-* **Home Page:** The page that is shown to the Registered User when they log in. 
 
 ## A. Functional Requirements
 
 * ### 1. User requirements
     
-    * **1.1. Guest User**
+    * **1.1.** Users shall be able to sign up anytime with their username, password and email.
 
-        * **1.1.1.** Guest users shall be able to sign up anytime.
+    * **1.2.** Users shall be able to search for projects.
 
-        * **1.1.2.** Guest users shall be able to search for projects.
-            *  **1.1.2.1.** Guest users should be able to filter the searching results according to the rating and the price.
+        *  **1.2.1.** Users should be able to filter the searching results according to the rating and the price.
 
-    * **1.2. Admin User**
+    * **1.3. Admin User**
 
-        * **1.2.1.** Admin users shall be able to view any registered user account, project, rating, comment, and report.
+        * **1.3.1.** Admin users shall be able to view any registered user account, project, rating, comment, and report.
 
-        * **1.2.2.** Admin users shall be able to block or remove any registered user account.
+        * **1.3.2.** Admin users shall be able to block or remove any registered user account.
 
-        * **1.2.3.** Admin users shall be able to view messages between registered users.
+        * **1.3.3.** Admin users shall be able to view messages between registered users.
 
-        * **1.2.4.** Admin users shall be able to message any registered user.
+        * **1.3.4.** Admin users shall be able to message any registered user.
 
-        * **1.2.5.** Admin users shall be able to edit, block or remove any project.
+        * **1.3.5.** Admin users shall be able to edit, block or remove any project.
 
-        * **1.2.6.** Admin users shall be able to search for projects.
+        * **1.3.6.** Admin users shall be able to search for projects.
 
-        * **1.2.7.** Admin users should be able to generate a report about projects, freelancers, and clients.
+        * **1.3.7.** Admin users should be able to generate a report about projects, freelancers, and clients.
 
-    * **1.3. Registered User**
+    * **1.4. Registered User**
 
-        * **1.3.1.** Registered users shall be able to log in.
+        * **1.4.1.** Registered users shall be able to log in with their username and password.
 
-        * **1.3.2.** Registered users shall be able to update their personal information and password.
+        * **1.4.2.** Registered users shall be able to update their personal information and password.
 
-        * **1.3.3.** Registered users shall have a virtual wallet.
+        * **1.4.3.** Registered users shall have a virtual wallet.
 
-            * **1.3.3.1.** Registered users shall be able to deposit money to and withdraw money from their virtual wallet.
-        * **1.3.4.** Registered users shall be able to search for projects and users.
-            * **1.3.4.1.** Registered users should be able to filter the searching results according to the rating and the price.
+            * **1.4.3.1.** Registered users shall be able to deposit money to and withdraw money from their virtual wallet.
 
-        * **1.3.5.** Registered users shall be able to view a project in its entirety
+        * **1.4.4.** Registered users shall be able to search for projects and users.
 
-        * **1.3.6.** Registered users shall be able to view any registered user profile page.
+            * **1.4.4.1.** Registered users should be able to filter the searching results according to the rating and the price.
 
-        * **1.3.7.** Registered users shall be able to message any registered user.
+        * **1.4.5.** Registered users shall be able to view a project in its entirety.
 
-        * **1.3.8.** Registered users shall be able to report any registered user account and any projects.
+        * **1.4.6.** Registered users shall be able to view any registered user profile information.
 
-        * **1.3.9.** Registered users shall be able to annotate freelancer portfolios, project description, project title, and project attachments.
+        * **1.4.7.** Registered users shall be able to send messages any registered user.
 
-        * **1.3.10.** Registered users shall be able to edit or delete their own annotations.
+        * **1.4.8.** Registered users shall be able to report any registered user account and any projects.
 
-        * **1.3.11.** Registered users on their home page:
+        * **1.4.9.** Registered users shall be able to annotate
 
-            * **1.3.11.1.** Shall be able to access their profile page via a link.
+            * **1.4.9.1.**  text areas such as freelancer portfolios, project description and project title with text or image.
 
-            * **1.3.11.2.** Shall be able to search for projects and users.
+            * **1.4.9.2.**  image areas such as project attachments with text or image.
 
-            * **1.3.11.3.** Shall be able to see notifications.
+        * **1.4.10.** Registered users shall be able to edit or delete their own annotations.
 
-            * **1.3.11.3.** Shall be able to access their wallet.
+        * **1.4.11.** Registered users:
 
-        * **1.3.12.** Registered users shall be able to create a profile page.
+            * **1.4.11.1.** Shall be able to access their profile.
+
+            * **1.4.11.2.** Shall be able to search for projects and users.
+
+            * **1.4.11.3.** Shall be able to access their wallet.
+
+        * **1.4.12.** Registered users shall be able to create their profile information.
             
-            * **1.3.12.1.** Registered users shall be able to add a profile picture to their profile page.
+            * **1.4.12.1.** Registered users shall be able to add a profile picture to their profile.
 
-            * **1.3.12.2.** Registered users shall be able to share their personal information on their profile page.
+            * **1.4.12.2.** Registered users shall be able to share their name, surname, age, gender and short text about themselves on their profile.
 
-                * **1.3.12.2.1.** Registered users shall be able to share their name and surname on their profile page.
+        * **1.4.13.** Registered users shall be able to switch between two user types, which are freelancer and client.
 
-                * **1.3.12.2.2.** Registered users shall be able to share their age on their profile page.
+            * **1.4.13.1. Freelancer**
 
-                * **1.3.12.2.3.** Registered users shall be able to share their gender on their profile page.
+                * **1.4.13.1.1.** Freelancers shall be able to create a profile.
 
-                * **1.3.12.2.4.** Registered users shall be able to share a short text about themselves on their profile page.
+                    * **1.4.13.1.1.1.** Freelancers shall be able to add semantic tags to their profile for their interests and their skills.
 
-        * **1.3.13.** Registered users shall be able to switch between two user types, which are freelancer and client.
+                    * **1.4.13.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile upon account creation.
 
-            * **1.3.13.1. Freelancer**
+                * **1.4.13.1.2.** Freelancers shall be able to view their ongoing projects.
 
-                * **1.3.13.1.1.** Freelancers shall be able to create a profile page.
+                * **1.4.13.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
 
-                    * **1.3.13.1.1.1.** Freelancers shall be able to add semantic tags to their profile page for their interests and their skills.
+                * **1.4.13.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
 
-                    * **1.3.13.1.1.2.** Freelancers shall be able to create a portfolio to be added to their profile page upon account creation.
+                * **1.4.13.1.5.** Freelancers shall be able to choose to add the project to his portfolio after a project is finished.
 
-                * **1.3.13.1.2.** Freelancers shall be able to view their ongoing projects.
+                * **1.4.13.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
 
-                * **1.3.13.1.3.** Freelancers shall be only able to rate and comment on a client after a project is finished.
-                * **1.3.13.1.4.** Freelancers shall be able to receive their payments via the virtual wallet.
+                * **1.4.13.1.7.** Freelancers shall be able to bid on a project.
 
-                * **1.3.13.1.5.** Freelancers shall be able to choose to add the project to his portfolio after a project is finished.
+            * **1.4.13.2. Client**
 
-                * **1.3.13.1.6.** Freelancers should be able to connect their LinkedIn profile to their account.
+                * **1.4.13.2.1.** Clients shall be able to create a project.
 
-                * **1.3.13.1.7.** Freelancers shall be able to bid on a project.
+                    * **1.4.13.2.1.1.** Clients shall be able to choose a topic for their project.
 
-            * **1.3.13.2. Client**
+                    * **1.4.13.2.1.2.** Clients shall be able to choose a deadline for their project.
 
-                * **1.3.13.2.1.** Clients on their home page:
+                    * **1.4.13.2.1.3.** Clients shall be able to specify an estimated budget for their project.
 
-                    * **1.3.13.2.1.1.** Shall be able to create a project.
+                    * **1.4.13.2.1.4.** Clients shall be able to upload attachments about their project.
 
-                        * **1.3.13.2.1.1.1.** Clients shall be able to choose a topic for their project.
+                    * **1.4.13.2.1.5.** Clients shall be able to associate semantic tags with their project.
 
-                        * **1.3.13.2.1.1.2.** Clients shall be able to choose a deadline for their project.
+                * **1.4.13.2.2.** Clients shall be able to select one of the bids from his/her project’s bid list.
 
-                        * **1.3.13.2.1.1.3.** Clients shall be able to specify an estimated budget for their project.
+                * **1.4.13.2.3.** Clients shall be able to offer their projects to a specific freelancer via push notifications.
 
-                        * **1.3.13.2.1.1.4.** Clients shall be able to upload attachments about their project.
+                * **1.4.13.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
 
-                        * **1.3.13.2.1.1.5.** Clients shall be able to associate semantic tags with their project.
+                * **1.4.13.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
 
-                    * **1.3.13.2.1.2.** Shall be able to view projects with same or similar semantic tags while creating a project.
+                * **1.4.13.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
 
-                * **1.3.13.2.2.** Clients shall be able to choose a freelancer’s bid for a project.
-
-                * **1.3.13.2.3.** Clients shall be able to send a push notification of their project to a specific freelancer.
-
-                * **1.3.13.2.4.** Clients shall be able to change the visibility of their projects to guest users, choosing either public or private.
-
-                * **1.3.13.2.5.** Clients shall be able to pay freelancers with the balance of their virtual wallet.
-
-                * **1.3.13.2.6.** Clients shall be able to rate and comment on a freelancer only after their project has been completed by that freelancer.
-
-                * **1.3.13.2.7.** Clients shall be able to change the details of the project within the bidding period.
+                * **1.4.13.2.7.** Clients shall be able to change the details of the project within the bidding period.
 
 * ### 2. System requirements
 
     * **2.1. Search**
 
-        * **2.1.1.** The system shall rank the results for project searches.
+        * **2.1.1.** The system shall rank the results for project searches according to multitude of parameters such as client name, topic, semantic tags, budget, project status or deadline.
 
-            * **2.1.1.1.** The system shall rank the results for project searches according to client name.
-
-            * **2.1.1.2.** The system shall rank the results for project searches according to topic.
-
-            * **2.1.1.3.** The system shall rank the results for project searches according to associated semantic tags.
-
-            * **2.1.1.4.** The system shall rank the results for project searches according to estimated budget.
-
-            * **2.1.1.5.** The system shall rank the results for project searches according to project status.
-
-            * **2.1.1.6.** The system shall rank the results for project searches according to deadline.
-
-        * **2.1.2.** The system shall rank the results for user searches.
-
-            * **2.1.2.1.** The system shall rank the results for user searches according to user name.
-
-            * **2.1.2.2.** The system shall rank the results for user searches according to associated semantic tags.
+        * **2.1.2.** The system shall rank the results for user searches according to multitude of parameters such as user, and semantic tags.
 
         * **2.1.3.** The system shall support search with keywords
 
     * **2.2. Recommendation**
 
-        * **2.1.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects. The system shall show them on clients' home page.
+        * **2.2.1.** The system shall generate freelancer recommendations for clients with similar semantic tags and portfolio information to their projects. 
 
-        * **2.1.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided. The system shall show them on freelancers' home page.
+        * **2.2.2.** The system shall generate project recommendations for freelancers according to the portfolio information and semantic tags they provided. 
     
     * **2.3. Notification**
 
         * **2.3.1.** The system shall be able to send notifications to:
+
           * **2.3.1.1.** the freelancer, when:
+
              * **2.3.1.1.1.** a project that the freelancer bidded finished its bidding period, or the freelancer won the bid for a project that they bidded.
+
              * **2.3.1.1.2.** the freelancer got a message from a registered user.
+
              * **2.3.1.1.3.** a client notified the freelancer about a project.
+
              * **2.3.1.1.4.** a project that the freelancer is involved in changed status.
+
           * **2.3.1.2.** the client, when:
+
              * **2.3.1.2.1.** a freelancer bidded to a project that the client opened.
+
              * **2.3.1.2.2.** the client got a message from a registered user.
+
              * **2.3.1.2.3.** an in progress project that the client owns changed status.
 
     * **2.4. Payment**
@@ -225,15 +210,19 @@
 
         * **2.5.1.** The system shall show all the transaction history to the registered users.
 
-    * **2.6. Landing Page**
+    * **2.6. General**
 
-        * **2.6.1.** The system shall show the total number of projects, freelancers, clients and total earnings of freelancers.
+        * **2.6.1.** The system shall be able to recommend similar projects while client creating a new project.
 
-        * **2.6.2.** The system shall list public projects.
+        * **2.6.2.** The system shall show the total number of projects, freelancers, clients and total earnings of freelancers.
 
-        * **2.6.3.** The system shall list most bided projects.
+        * **2.6.3.** The system shall list public projects.
 
-        * **2.6.4.** The system shall exhibit user testimonials.
+        * **2.6.4.** The system shall list most bided projects.
+
+        * **2.6.5.** The system shall exhibit user testimonials.
+
+        * **2.6.6.** The system shall show recent and popular projects freelancer users.
 
 ## B. Non-functional Requirements
 
@@ -246,7 +235,9 @@
     * **2.1.** The system shall have a Web application that supports:
 
       * **2.1.1.** Chrome browser version 63 and up
+
       * **2.1.2.** Firefox browser version 58 and up
+
       * **2.1.3.** Opera browser version 50 and up
 
     * **2.2.** The system shall have an Android application that supports version 6.0 Android Marshmallow and later (used by 57.7% of Android Users according to February 5, 2018, Android Dashboard).
@@ -262,7 +253,9 @@
     * **4.2.** Wikidata API shall be used for fetching semantic tags.
 
     * **4.3.** Push notifications shall be used to notify users of possible changes of contracts.
+
       * **4.3.1.** Chrome push notifications API for Web
+
       * **4.3.2.** Google push notifications API for Android 
 
     * **4.4.** LinkedIn API should be used for connecting user accounts to LinkedIn accounts and fetching information.
