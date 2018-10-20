@@ -6,6 +6,7 @@
 * Don't mix different functionalities inside a class/struct/function/file
 * Hardcoding strings is ok
 * When creating a new UI element, use `ElementType_elementScreen_elementDescription` for id
+* When creating / designing UI, you can use Android Studio designer for easy/fast development. Code-generated UI's are also allowed, but beware that it's more work.
 
 # Issue Guidelines
 
