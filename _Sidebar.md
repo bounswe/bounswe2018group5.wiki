@@ -11,7 +11,8 @@
    * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group5/wiki/Sequence-Diagram)
 * [[Guidelines]]
 
-## Milestone Reports
+
+## Milestone Reports
 * [Cmpe 451 Milestone I Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-451-milestone-I-report.pdf)
 * [Cmpe 352 Milestone Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-352-report.pdf)
 
