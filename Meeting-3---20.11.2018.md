@@ -1,4 +1,4 @@
-# Meeting 12 - 20.11.2018
+# Meeting 3 - 20.11.2018
 
 ## Agenda
 * Discuss Endpoints
