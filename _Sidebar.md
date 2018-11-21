@@ -32,7 +32,7 @@
 ### CmpE 451 Meeting Notes
 * [[Meeting 1 - 25.09.2018]]
 * [[Meeting 2 - 02.10.2018]]
-
+* [[Meeting 3 - 20.11.2018]]
 
 ### CmpE 352 Meeting Notes
 * [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
@@ -47,11 +47,6 @@
 * [[Meeting 9 - 04.04.2018]]
 * [[Meeting 10 - 11.04.2018]]
 * [[Meeting 11 - 16.05.2018]]
-* [[Meeting 12 - 20.11.2018]]
-
-
-
-
 
 ## Group Members
 * [Bahadır Öncel](https://github.com/bounswe/bounswe2018group5/wiki/bahadir-oncel) (Communicator)
