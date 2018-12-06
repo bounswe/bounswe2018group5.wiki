@@ -13,8 +13,11 @@
 
 
 ## Milestone Reports
-* [Cmpe 451 Milestone I Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-451-milestone-I-report.pdf)
-* [Cmpe 352 Milestone Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-352-report.pdf)
+### CmpE451
+* [Milestone I Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-451-milestone-I-report.pdf)
+* [Milestone II Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/CmpE_451___Milestone2_Report.pdf)
+### CmpE352
+* [Milestone Report](https://github.com/bounswe/bounswe2018group5/blob/master/plan/cmpe-352-report.pdf)
 
 ## Resources
 * [[Team Communication Plan]]
