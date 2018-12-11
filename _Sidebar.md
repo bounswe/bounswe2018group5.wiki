@@ -37,7 +37,7 @@
 * [[Meeting 2 - 02.10.2018]]
 * [[Meeting 3 - 20.11.2018]]
 * [[Meeting 4 - 27.11.2018]]
-* [[Meeting 5a - 11.12.2018]]
+* [[Meeting 5a (Frontend Meeting) - 11.12.2018]]
 
 ### CmpE 352 Meeting Notes
 * [Meeting 1 - 07.02.2018](https://github.com/bounswe/bounswe2018group5/wiki/Meeting-1---07.02.2018) 
