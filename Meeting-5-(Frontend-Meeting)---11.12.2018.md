@@ -1,4 +1,4 @@
-# Meeting 5a (Frontend Meeting) - 11.12.2018
+# Meeting 5 (Frontend Meeting) - 11.12.2018
 
 ## Agenda
 * Discuss Deliverables for Final Milestone
