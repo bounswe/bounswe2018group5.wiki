@@ -20,8 +20,8 @@
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
-CREATE_PROJECT_V | Create a project with valid parameters | <ul> <li>Go to home page or projects page as a client</li> <li>Click on create project</li> </ul> | <ul> <li>Project Title: Snapchat Clone </li> <li>Description: I want to marry a Victoria's Secret model so i need a snapchat clone app asap </li> <li> Tags: ios,android </li><li> Budget: 2500$ </li><li> Deadline:01.04.2019 </li> </ul> | Project will be created | Project will be created |
-CREATE_PROJECT_I | Try creating a project without entering budget |<ul> <li>Go to home page or projects page as a client</li> <li>Click on create project</li> </ul>  |  <ul> <li>Project Title: Snapchat Clone </li> <li>Description: I want to marry a Victoria's Secret model so i need a snapchat clone app asap </li> <li> Tags: ios,android </li><li> Deadline:01.04.2019 </li> </ul> | Project creation will fail | Project creation will fail | 
+CREATE_PROJECT_V | Create a project with valid parameters | <ul> <li>Go to home page or projects page as a client</li> <li>Click on + button </li> </ul> | <ul> <li>Project Title: Snapchat Clone </li> <li>Description: I want to marry a Victoria's Secret model so i need a snapchat clone app asap </li><li> Deadline:01.04.2019 </li> <li> Budget: 2500$ </li> <li> Tags: ios,android </li> </ul> | Project will be created | Project will be created |
+CREATE_PROJECT_I | Try creating a project without entering budget |<ul> <li>Go to home page or projects page as a client</li> <li>Click on + button</li> </ul>  |  <ul> <li>Project Title: Snapchat Clone </li> <li>Description: I want to marry a Victoria's Secret model so i need a snapchat clone app asap </li> <li> Deadline:01.04.2019 </li> <li> Tags: ios,android </li> </ul> | Project creation will fail | Project creation will fail | 
 
 # Test Case ID: BID_ON_PROJECT
 
