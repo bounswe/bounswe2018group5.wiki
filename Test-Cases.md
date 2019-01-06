@@ -129,7 +129,7 @@ RECOMMEND_PROJECT_P | See recommended projects | <ul> <li>Go to home page </li> 
 RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> </ul> | <p align="center">none</p> | Recommended Project List: <ul> <li>Snapchat Clone</li><li>...</li><li>App To See Where My Boyfriend Is</li></ul> |  |
 
 
-# Test Case ID: SEARCH_FOR_PROJECTS_BY_RANKING
+# Test Case ID: SEARCH_FOR_PROJECTS
 
 **Reference to Requirement:** 1.1.7., 1.2.6., 1.3.4., 2.1.1.6.
 
@@ -137,7 +137,7 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 
 **Priority:** High
 
-**Title:** Search for Projects by Ranking according to Deadline
+**Title:** Search for Projects by keyword
 
 **Designed by:** Güliz İrem Gökçeler
 
@@ -151,7 +151,7 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 
 | Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
-| SEARCH_FOR_PROJECTS | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li><li>Select the ranking type</li></ul> | <ul><li>Keyword:"backend"</li><li>Rank by: deadline</li></ul>| Search results will be displayed  |  |  |
+| SEARCH_FOR_PROJECTS | Search for a project with a keyword | <ul><li>Click search bar</li><li>Input a keyword</li><li>Click on search button</li> </ul> | <ul><li>Keyword:"backend"</li></ul>| Search results will be displayed  |  |  |
 
 # Test Case ID: FINISH_PROJECT_GIVE_COMMENT&RATE
 
