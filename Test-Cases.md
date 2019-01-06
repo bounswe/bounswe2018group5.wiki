@@ -1,6 +1,6 @@
 # Test Case ID: CREATE_PROJECT
 
-**Reference to Requirement:** 1.3.11.2.1.1.
+**Reference to Requirement:** 1.4.13.2.1.
 
 **Module Name:** Project
 
@@ -25,7 +25,7 @@ CREATE_PROJECT_I | Try creating a project without entering budget |<ul> <li>Go t
 
 # Test Case ID: BID_ON_PROJECT
 
-**Reference to Requirement:** 1.3.11.1.7, 2.3.1.2
+**Reference to Requirement:** 1.4.13.1.7., 2.3.1.2
 
 **Module Name:** Project
 
@@ -45,8 +45,8 @@ CREATE_PROJECT_I | Try creating a project without entering budget |<ul> <li>Go t
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
-BID_ON_PROJECT_V | Try to bid on a project with valid input | <ul> <li>Open an available project's view page</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Pick me!"</li> </ul> | Bid will be placed |  |
-BID_ON_PROJECT_I | Try to bid on a project with invalid input | <ul> <li>Open an available project's view page</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: -100</li> <li>Note: "I will give you money if you choose me!"</li> </ul> | Bid will not be placed |  |
+BID_ON_PROJECT_V | Try to bid on a project with valid input | <ul> <li>Open an available project's view page</li> <li>Click bid on project button</li> <li>Input price and note</li> <li>Click add bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Pick me!"</li> </ul> | Bid will be placed |  |
+BID_ON_PROJECT_I | Try to bid on a project with invalid input | <ul> <li>Open an available project's view page</li> <li>Click bid on project button</li> <li>Input price and note</li> <li>Click add bid button</li> </ul> | <ul> <li>Bid price: -100</li> <li>Note: "I will give you money if you choose me!"</li> </ul> | Bid will not be placed |  |
 
 # Test Case ID: ADD_FUNDS
 
@@ -75,7 +75,7 @@ ADD_FUNDS_I | Try adding funds with invalid credit card information |<ul> <li>Go
 
 # Test Case ID: BID_NOTIFICATION
 
-**Reference to Requirement:** 2.3.1.1.1, 2.3.1.2
+**Reference to Requirement:** 1.4.13.2.2, 2.3.1.1.1, 2.3.1.2
 
 **Module Name:** Project
 
@@ -99,13 +99,13 @@ ADD_FUNDS_I | Try adding funds with invalid credit card information |<ul> <li>Go
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
-BID_NOTIFICATION_F_W | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the freelancer's bid</li> </ul> | - | The freelancer will receive a notification, stating that they have won the bid |  |
+BID_NOTIFICATION_F_W | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the freelancer's bid</li> </ul> | - | The freelancer will receive a notification on his project's page, stating that they have won the bid |  |
 BID_NOTIFICATION_F_L | Notify the freelancer when the project's bidding period has ended | <ul> <li>Open the project view page as the client, who created the project</li> <li>Accept the a bid other than the testing freelancer</li> </ul> | - | The freelancer will receive a notification, stating that the bidding period is over |  |
-BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the project | <ul> <li>Open the project view page as the freelancer</li> <li>Input price and note</li> <li>Click place bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Choose me!"</li> </ul> | The client will receive a notification, stating that a bid has been placed on their project |  |
+BID_NOTIFICATION_C | Notify the client when the freelancer places a bid on the project | <ul> <li>Open the project view page as the freelancer</li> <li>Input price and note</li> <li>Click add bid button</li> </ul> | <ul> <li>Bid price: 100</li> <li>Note: "Choose me!"</li> </ul> | The client will receive a notification on his project's view page, stating that a bid has been placed on their project |  |
 
 # Test Case ID: RECOMMEND_PROJECTS
 
-**Reference to Requirement:** 1.3.11.1.2  ,  2.1.2
+**Reference to Requirement:** 2.2.2
 
 **Module Name:** Project
 
@@ -131,7 +131,7 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 
 # Test Case ID: SEARCH_FOR_PROJECTS
 
-**Reference to Requirement:** 1.1.7., 1.2.6., 1.3.4., 2.1.1.6.
+**Reference to Requirement:** 1.2., 1.3.6., 1.4.4., 2.1.3.
 
 **Module Name:** Project
 
@@ -155,7 +155,7 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 
 # Test Case ID: FINISH_PROJECT_GIVE_COMMENT&RATE
 
-**Reference to Requirement:** 1.3.11.2.7
+**Reference to Requirement:** 1.4.12.2.6
 
 **Module Name:** Project
 
@@ -175,12 +175,12 @@ RECOMMEND_PROJECT_A | See recommended projects | <ul> <li>Go to home page </li> 
 
 Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------- | -------------
-FINISH_PROJECT_GIVE_COMMENT&RATE_V | Finish the project having a freelancer, and can give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with project’s freelancer information.</li> <li>Choose rate and type comment</li> <li>Click send rate&comment button</li> </ul> | <ul> <li>rate: 4.5</li> <li>Comment: “Good Job!”</li> </ul> | Rating will be send and affect the freelancer rating. |  |
-FINISH_PROJECT_GIVE_COMMENT&RATE_I | Finish the project not having a freelancer, and cannot give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> <li>Open a window with a message “this project does not have a freelancer”.</li> </ul> |  | Client will not rate. |  |
+FINISH_PROJECT_GIVE_COMMENT&RATE_V | Finish the project having a freelancer, and can give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project button</li> <li>After finish, click rate button </li> <li>Enter rate and type comment</li> <li>Click send rate&comment button</li> </ul> | <ul> <li>rate: 4.5</li> <li>Comment: “Good Job!”</li> </ul> | Rating will be send and affect the freelancer rating. |  |
+FINISH_PROJECT_GIVE_COMMENT&RATE_I | Finish the project not having a freelancer, and cannot give a comment and rate. | <ul> <li>Open her/his open project’s view page</li> <li>Click finish project Button</li> </ul> |  | Client will not rate. |  |
 
 # Test Case ID: RECOMMEND_FREELANCERS
 
-**Reference to Requirement:** 1.3.11.2.6, 2.1.1
+**Reference to Requirement:** 2.2.1.
 
 **Module Name:** Project
 
@@ -209,7 +209,7 @@ RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on ho
 
 # Test Case ID: CONNECT_LINKEDIN_PROFILE #
 
-**Reference to Requirement:** 1.3.11.1.6.
+**Reference to Requirement:** 1.4.13.1.6.
 
 **Module Name:** Project
 
@@ -231,13 +231,13 @@ RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on ho
 
 | Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
-| CONNECT_LINKEDIN_PROFILE_V | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters his/her Linkedin email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mertkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| Connection is succesfull.  |  |  |
-| CONNECT_LINKEDIN_PROFILE_I | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Click on "Add a Linkedin Account" </li><li>Enters non-existing email</li><li>Enters the password </li><li>Clicks connect</li></ul> | <ul><li>Email:"mrtkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| System will show an error message.   |  |  |
+| CONNECT_LINKEDIN_PROFILE_V | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Clicks on Linkedin button </li><li>Enters his/her Linkedin email</li><li>Enters the password </li><li>Clicks "Allow access" button</li></ul> | <ul><li>Email:"mertkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| Connection is succesfull.  |  |  |
+| CONNECT_LINKEDIN_PROFILE_I | He/she wants to connect his/her Linkedin profile to his/her account | <ul><li>Clicks on Linkedin button</li><li>Enters non-existing Linkedin email</li><li>Enters the password </li><li>Clicks "Allow access" button </li></ul> | <ul><li>Email:"mrtkizil@gmail.com"</li><li>Password: mert0Kizil4</li></ul>| System will show an error message.   |  |  |
 
 
 # Test Case ID: SEND_MESSAGE #
 
-**Reference to Requirement:** 1.3.7.
+**Reference to Requirement:** 1.4.7.
 
 **Module Name:** Project
 
@@ -254,13 +254,15 @@ RECOMMEND_FREELANCERS_IOS | Client is offered with recommended freelancers on ho
 **Test Date:**
 
 **Preconditions:**  
-* User shall be signed in and on his/her profile page.
-* User shall not be blocked by the user whom want to send message.
-* Input username shall be valid and exist on the system.
+* Two different cases exist. First one is that the user wants to send message to another one whom he has not send message previously. Second one is that the user wants to send message to another one having a conversation with him before.   
+* For the first case(SEND_MESSAGE_FC): User shall be signed in and on the profile page of the user whom message will be sent.
+* For the second case(SEND_MESSAGE_SC): User shall be signed in. He/She may be either on the profile page of the user whom message will be sent or may go to his/her own messages page.
 
 | Case ID | Test Scenario | Steps of Testing | Test Input | Expected Output | Actual Output | Pass\Fail | 
 | --------- | ---------------------------------- | --------- | --------- | --------- | --------- | --------- |
-| SEND_MESSAGE_V | User wants to send a message to another user. | <ul><li>Clicks on message button </li><li>Enters the username whom message will be sent</li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Deniz Duran"</li><li>Text:"Hello!"</li></ul>| System will send the message succesfully  |  |  |
-| SEND_MESSAGE_I | User tries to send message to a non-existant user | <ul><li>Clicks on message button </li><li>Enters non-existant username </li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Derya Deniz"</li><li>Text:"Hello!"</li></ul>| System will show:"No such an user exists!"   |  |  |
-| SEND_MESSAGE_I | User tries to send message to an user that blocked him earlier. | <ul><li>Clicks on message button </li><li>Enters the username </li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>To:"Mete Kocaman"</li><li>Text:"Hello!"</li></ul>| System will show:"You can not message to that user!"   |  |  |
+| SEND_MESSAGE_FC | User wants to send a message to another user. | <ul> <li>Goes to the profile page of the user whom message will sent </li><li>Clicks on send message button </li><li>Enters the text </li><li>Clicks send button</li></ul> | <ul><li>Text:"Hello!"</li></ul>| System will send the message successfully.  |  |  |
+| SEND_MESSAGE_SC | User wants to send a message to another user. | <ul> <li>Goes to the his/her messages page. </li> <li>Selects the user whom message will be sent from side bar </li> <li>Enters the text </li> <li>Clicks send button</li></ul> | <ul><li>Text:"Hello!"</li></ul>| System will send the message successfully.   |  |  |
+| SEND_MESSAGE_FC_I | User tries to send message without typing anything | <ul> <li>Goes to the profile page of the user whom message will be sent </li><li>Clicks on send message button </li><li>Enters nothing </li><li>Clicks send button</li></ul> | <ul><li>Text:""</li></ul>| System will not send the message until the user types something into text field.   |  |  |
+SEND_MESSAGE_SC_I | User tries to send message without typing anything | <ul> <li> Goes to the his/her messages page. </li><li>Selects the user whom message will be sent from side bar  </li><li>Enters nothing </li><li>Clicks send button</li></ul> | <ul><li>Text:""</li></ul>| System will not send the message until the user types something into text field.   |  |  |
+
 
