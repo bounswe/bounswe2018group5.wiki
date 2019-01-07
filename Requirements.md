@@ -6,7 +6,7 @@
 
 * **Admin User:** A user that is specially chosen by the developers, or other Admin Users, in order to maintain the system's content. They have more powers than other users, outlined in the Functional Requirements section below.
 
-* **Registered User:** A user that has logged in to the system. They can choose the role of Freelancer, Client or both.
+* **Registered User:** A user that has logged in to the system. They can choose the role of Freelancer or Client.
 
 * **Role of Freelancer:** A role that wants to take on Projects for Clients in exchange for payment.
 
