@@ -10,6 +10,7 @@
    * [[Class Diagram]]
    * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group5/wiki/Sequence-Diagram)
 * [[Guidelines]]
+* [[Manuals]]
 
 
 ## Milestone Reports
